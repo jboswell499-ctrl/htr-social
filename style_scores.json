@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 22:43",
+ "updated": "2026-12-03 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -10,11 +10,11 @@
    "comments": 0
   },
   "fresh-anton": {
-   "n": 2,
-   "avg_views": 57.0,
+   "n": 3,
+   "avg_views": 42.3,
    "avg_likes": 1.0,
-   "likes_per_100_views": 1.75,
-   "shares": 0,
+   "likes_per_100_views": 2.36,
+   "shares": 1,
    "comments": 2
   },
   "fresh-black": {
@@ -34,18 +34,18 @@
    "comments": 0
   },
   "fresh-inter": {
-   "n": 5,
-   "avg_views": 80.2,
-   "avg_likes": 1.2,
-   "likes_per_100_views": 1.5,
-   "shares": 2,
-   "comments": 1
+   "n": 4,
+   "avg_views": 88.2,
+   "avg_likes": 1.25,
+   "likes_per_100_views": 1.42,
+   "shares": 1,
+   "comments": 0
   },
   "fresh-marker": {
-   "n": 4,
-   "avg_views": 70.5,
-   "avg_likes": 1.0,
-   "likes_per_100_views": 1.42,
+   "n": 3,
+   "avg_views": 45.7,
+   "avg_likes": 0.67,
+   "likes_per_100_views": 1.46,
    "shares": 0,
    "comments": 0
   },
@@ -77,11 +77,11 @@
     "comments": 0
    },
    "fresh-anton": {
-    "n": 2,
-    "avg_views": 57.0,
+    "n": 3,
+    "avg_views": 42.3,
     "avg_likes": 1.0,
-    "likes_per_100_views": 1.75,
-    "shares": 0,
+    "likes_per_100_views": 2.36,
+    "shares": 1,
     "comments": 2
    },
    "fresh-black": {
@@ -101,12 +101,12 @@
     "comments": 0
    },
    "fresh-inter": {
-    "n": 3,
-    "avg_views": 54.3,
+    "n": 2,
+    "avg_views": 57.5,
     "avg_likes": 1.0,
-    "likes_per_100_views": 1.84,
-    "shares": 2,
-    "comments": 1
+    "likes_per_100_views": 1.74,
+    "shares": 1,
+    "comments": 0
    },
    "fresh-marker": {
     "n": 2,
@@ -151,10 +151,10 @@
     "comments": 0
    },
    "fresh-marker": {
-    "n": 2,
-    "avg_views": 122.5,
-    "avg_likes": 1.5,
-    "likes_per_100_views": 1.22,
+    "n": 1,
+    "avg_views": 100.0,
+    "avg_likes": 1.0,
+    "likes_per_100_views": 1.0,
     "shares": 0,
     "comments": 0
    },
