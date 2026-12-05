@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-03 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-04 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -8,13 +8,13 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
-| fresh-hand | 4 | 195.8 | 6.00 | 3.07 | 1 | 0 |
-| fresh-type | 3 | 112.0 | 3.67 | 3.27 | 0 | 0 |
+| fresh-black | 1 | 119.0 | 1.00 | 0.84 | 0 | 0 |
 | fresh-inter | 4 | 88.2 | 1.25 | 1.42 | 1 | 0 |
-| fresh-black | 2 | 69.0 | 1.00 | 1.45 | 0 | 1 |
+| fresh-type | 3 | 77.0 | 3.33 | 4.33 | 0 | 0 |
 | fresh-serif | 3 | 59.0 | 1.00 | 1.69 | 2 | 1 |
 | fresh-marker | 3 | 45.7 | 0.67 | 1.46 | 0 | 0 |
 | fresh-anton | 3 | 42.3 | 1.00 | 2.36 | 1 | 2 |
+| fresh-hand | 3 | 39.3 | 1.00 | 2.54 | 1 | 0 |
 | focus-list | 3 | 38.3 | 1.00 | 2.61 | 2 | 0 |
 
 ## Instagram
@@ -26,18 +26,18 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 | fresh-anton | 3 | 42.3 | 1.00 | 2.36 | 1 | 2 |
 | focus-list | 3 | 38.3 | 1.00 | 2.61 | 2 | 0 |
 | fresh-hand | 2 | 37.0 | 1.00 | 2.70 | 1 | 0 |
-| fresh-black | 1 | 19.0 | 1.00 | 5.26 | 0 | 1 |
 | fresh-marker | 2 | 18.5 | 0.50 | 2.70 | 0 | 0 |
+| fresh-type | 1 | 11.0 | 1.00 | 9.09 | 0 | 0 |
 
 ## Tiktok
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
-| fresh-hand | 2 | 354.5 | 11.00 | 3.10 | 0 | 0 |
 | fresh-black | 1 | 119.0 | 1.00 | 0.84 | 0 | 0 |
 | fresh-inter | 2 | 119.0 | 1.50 | 1.26 | 0 | 0 |
-| fresh-type | 3 | 112.0 | 3.67 | 3.27 | 0 | 0 |
+| fresh-type | 2 | 110.0 | 4.50 | 4.09 | 0 | 0 |
 | fresh-marker | 1 | 100.0 | 1.00 | 1.00 | 0 | 0 |
+| fresh-hand | 1 | 44.0 | 1.00 | 2.27 | 0 | 0 |
 
 Read with care: fewer than 3 posts per look is noise, and TikTok views swing with the hook as much as with the look.
 
@@ -45,9 +45,6 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 
 | Date | Slot | Look | Palette | Views | Likes | Shares | Scored | Hook |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-11 | IG-1 | fresh-black | forest | 19 | 1 | 0 | yes | 2 ways to waste a year working hard |
-| 2026-11-12 | TT-1 | fresh-type | olive | 116 | 2 | 0 | yes | 3 places where needing it costs you |
-| 2026-11-12 | TT-3 | fresh-hand | plum | 665 | 21 | 0 | yes | Your steady job is your riskiest bet. |
 | 2026-11-12 | IG-1 | fresh-anton | bone-red | 16 | 1 | 0 | yes | 2 kinds of money. Only one frees you. |
 | 2026-11-13 | TT-1 | fresh-inter | mustard | 137 | 2 | 0 | yes | Plan stopped working? Change 1 thing. Never the other. |
 | 2026-11-13 | TT-3 | fresh-marker | navy-gold | 100 | 1 | 0 | yes | Grinding with no plan costs you 3 things. |
@@ -70,6 +67,7 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-11-30 | TT-1 | fresh-inter | forest | 101 | 1 | 0 | yes | If they keep score, it wasn't a gift. |
 | 2026-11-30 | IG-1 | fresh-hand | bone-red | 9 | 1 | 0 | yes | Most bad deals can't survive 24 hours. |
 | 2026-12-01 | IG-1 | fresh-anton | paper-navy | 13 | 1 | 1 | yes | 4 questions your inner circle should pass. |
-| 2026-12-02 | IG-1 | fresh-type | plum | 8 | 1 | 0 | no (new) | 3 things quietly eat your raise. |
+| 2026-12-02 | IG-1 | fresh-type | plum | 11 | 1 | 0 | yes | 3 things quietly eat your raise. |
+| 2026-12-03 | IG-1 | fresh-black | sand | 4 | 0 | 0 | no (new) | 4 promises every money scam makes |
 
-26 logged posts matched, 131 not found in the metrics yet.
+24 logged posts matched, 134 not found in the metrics yet.
