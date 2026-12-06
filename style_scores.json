@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 22:42",
+ "updated": "2026-12-05 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -10,19 +10,19 @@
    "comments": 0
   },
   "fresh-anton": {
-   "n": 3,
-   "avg_views": 42.3,
+   "n": 2,
+   "avg_views": 55.5,
    "avg_likes": 1.0,
-   "likes_per_100_views": 2.36,
+   "likes_per_100_views": 1.8,
    "shares": 1,
-   "comments": 2
+   "comments": 1
   },
   "fresh-black": {
-   "n": 1,
-   "avg_views": 119.0,
+   "n": 2,
+   "avg_views": 68.5,
    "avg_likes": 1.0,
-   "likes_per_100_views": 0.84,
-   "shares": 0,
+   "likes_per_100_views": 1.46,
+   "shares": 1,
    "comments": 0
   },
   "fresh-hand": {
@@ -34,18 +34,18 @@
    "comments": 0
   },
   "fresh-inter": {
-   "n": 4,
-   "avg_views": 88.2,
-   "avg_likes": 1.25,
-   "likes_per_100_views": 1.42,
+   "n": 3,
+   "avg_views": 72.0,
+   "avg_likes": 1.0,
+   "likes_per_100_views": 1.39,
    "shares": 1,
    "comments": 0
   },
   "fresh-marker": {
-   "n": 3,
-   "avg_views": 45.7,
-   "avg_likes": 0.67,
-   "likes_per_100_views": 1.46,
+   "n": 2,
+   "avg_views": 18.5,
+   "avg_likes": 0.5,
+   "likes_per_100_views": 2.7,
    "shares": 0,
    "comments": 0
   },
@@ -59,9 +59,9 @@
   },
   "fresh-type": {
    "n": 3,
-   "avg_views": 77.0,
+   "avg_views": 77.3,
    "avg_likes": 3.33,
-   "likes_per_100_views": 4.33,
+   "likes_per_100_views": 4.31,
    "shares": 0,
    "comments": 0
   }
@@ -77,12 +77,20 @@
     "comments": 0
    },
    "fresh-anton": {
-    "n": 3,
-    "avg_views": 42.3,
+    "n": 2,
+    "avg_views": 55.5,
     "avg_likes": 1.0,
-    "likes_per_100_views": 2.36,
+    "likes_per_100_views": 1.8,
     "shares": 1,
-    "comments": 2
+    "comments": 1
+   },
+   "fresh-black": {
+    "n": 1,
+    "avg_views": 18.0,
+    "avg_likes": 1.0,
+    "likes_per_100_views": 5.56,
+    "shares": 1,
+    "comments": 0
    },
    "fresh-hand": {
     "n": 2,
@@ -118,9 +126,9 @@
    },
    "fresh-type": {
     "n": 1,
-    "avg_views": 11.0,
+    "avg_views": 12.0,
     "avg_likes": 1.0,
-    "likes_per_100_views": 9.09,
+    "likes_per_100_views": 8.33,
     "shares": 0,
     "comments": 0
    }
@@ -143,18 +151,10 @@
     "comments": 0
    },
    "fresh-inter": {
-    "n": 2,
-    "avg_views": 119.0,
-    "avg_likes": 1.5,
-    "likes_per_100_views": 1.26,
-    "shares": 0,
-    "comments": 0
-   },
-   "fresh-marker": {
     "n": 1,
-    "avg_views": 100.0,
+    "avg_views": 101.0,
     "avg_likes": 1.0,
-    "likes_per_100_views": 1.0,
+    "likes_per_100_views": 0.99,
     "shares": 0,
     "comments": 0
    },
