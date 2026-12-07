@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 22:42",
+ "updated": "2026-12-06 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -18,10 +18,10 @@
    "comments": 1
   },
   "fresh-black": {
-   "n": 2,
-   "avg_views": 68.5,
+   "n": 1,
+   "avg_views": 20.0,
    "avg_likes": 1.0,
-   "likes_per_100_views": 1.46,
+   "likes_per_100_views": 5.0,
    "shares": 1,
    "comments": 0
   },
@@ -42,26 +42,26 @@
    "comments": 0
   },
   "fresh-marker": {
-   "n": 2,
-   "avg_views": 18.5,
-   "avg_likes": 0.5,
-   "likes_per_100_views": 2.7,
+   "n": 3,
+   "avg_views": 15.3,
+   "avg_likes": 0.67,
+   "likes_per_100_views": 4.35,
    "shares": 0,
    "comments": 0
   },
   "fresh-serif": {
-   "n": 3,
-   "avg_views": 59.0,
+   "n": 2,
+   "avg_views": 26.5,
    "avg_likes": 1.0,
-   "likes_per_100_views": 1.69,
-   "shares": 2,
-   "comments": 1
+   "likes_per_100_views": 3.77,
+   "shares": 1,
+   "comments": 0
   },
   "fresh-type": {
-   "n": 3,
-   "avg_views": 77.3,
-   "avg_likes": 3.33,
-   "likes_per_100_views": 4.31,
+   "n": 2,
+   "avg_views": 62.5,
+   "avg_likes": 4.0,
+   "likes_per_100_views": 6.4,
    "shares": 0,
    "comments": 0
   }
@@ -86,9 +86,9 @@
    },
    "fresh-black": {
     "n": 1,
-    "avg_views": 18.0,
+    "avg_views": 20.0,
     "avg_likes": 1.0,
-    "likes_per_100_views": 5.56,
+    "likes_per_100_views": 5.0,
     "shares": 1,
     "comments": 0
    },
@@ -109,20 +109,20 @@
     "comments": 0
    },
    "fresh-marker": {
-    "n": 2,
-    "avg_views": 18.5,
-    "avg_likes": 0.5,
-    "likes_per_100_views": 2.7,
+    "n": 3,
+    "avg_views": 15.3,
+    "avg_likes": 0.67,
+    "likes_per_100_views": 4.35,
     "shares": 0,
     "comments": 0
    },
    "fresh-serif": {
-    "n": 3,
-    "avg_views": 59.0,
+    "n": 2,
+    "avg_views": 26.5,
     "avg_likes": 1.0,
-    "likes_per_100_views": 1.69,
-    "shares": 2,
-    "comments": 1
+    "likes_per_100_views": 3.77,
+    "shares": 1,
+    "comments": 0
    },
    "fresh-type": {
     "n": 1,
@@ -134,14 +134,6 @@
    }
   },
   "tiktok": {
-   "fresh-black": {
-    "n": 1,
-    "avg_views": 119.0,
-    "avg_likes": 1.0,
-    "likes_per_100_views": 0.84,
-    "shares": 0,
-    "comments": 0
-   },
    "fresh-hand": {
     "n": 1,
     "avg_views": 44.0,
@@ -159,10 +151,10 @@
     "comments": 0
    },
    "fresh-type": {
-    "n": 2,
-    "avg_views": 110.0,
-    "avg_likes": 4.5,
-    "likes_per_100_views": 4.09,
+    "n": 1,
+    "avg_views": 113.0,
+    "avg_likes": 7.0,
+    "likes_per_100_views": 6.19,
     "shares": 0,
     "comments": 0
    }
