@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-09 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-10 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -10,10 +10,10 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 |---|---|---|---|---|---|---|
 | fresh-inter | 3 | 95.0 | 1.33 | 1.40 | 0 | 0 |
 | fresh-hand | 2 | 37.0 | 1.00 | 2.70 | 1 | 0 |
-| focus-list | 3 | 25.0 | 1.33 | 5.33 | 1 | 0 |
-| fresh-serif | 3 | 22.0 | 1.00 | 4.55 | 1 | 0 |
-| fresh-black | 1 | 20.0 | 1.00 | 5.00 | 1 | 0 |
-| fresh-marker | 3 | 15.3 | 0.67 | 4.35 | 0 | 0 |
+| focus-list | 3 | 25.3 | 1.67 | 6.58 | 1 | 0 |
+| fresh-black | 2 | 20.5 | 1.50 | 7.32 | 2 | 0 |
+| fresh-serif | 2 | 20.0 | 1.00 | 5.00 | 1 | 0 |
+| fresh-marker | 3 | 15.7 | 1.00 | 6.38 | 0 | 0 |
 | fresh-anton | 1 | 13.0 | 1.00 | 7.69 | 1 | 0 |
 | fresh-type | 2 | 13.0 | 1.00 | 7.69 | 1 | 0 |
 
@@ -22,11 +22,11 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
 | fresh-hand | 2 | 37.0 | 1.00 | 2.70 | 1 | 0 |
-| focus-list | 3 | 25.0 | 1.33 | 5.33 | 1 | 0 |
-| fresh-serif | 3 | 22.0 | 1.00 | 4.55 | 1 | 0 |
-| fresh-black | 1 | 20.0 | 1.00 | 5.00 | 1 | 0 |
+| focus-list | 3 | 25.3 | 1.67 | 6.58 | 1 | 0 |
+| fresh-black | 2 | 20.5 | 1.50 | 7.32 | 2 | 0 |
+| fresh-serif | 2 | 20.0 | 1.00 | 5.00 | 1 | 0 |
 | fresh-inter | 1 | 18.0 | 1.00 | 5.56 | 0 | 0 |
-| fresh-marker | 3 | 15.3 | 0.67 | 4.35 | 0 | 0 |
+| fresh-marker | 3 | 15.7 | 1.00 | 6.38 | 0 | 0 |
 | fresh-anton | 1 | 13.0 | 1.00 | 7.69 | 1 | 0 |
 | fresh-type | 2 | 13.0 | 1.00 | 7.69 | 1 | 0 |
 
@@ -42,7 +42,6 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 
 | Date | Slot | Look | Palette | Views | Likes | Shares | Scored | Hook |
 |---|---|---|---|---|---|---|---|---|
-| 2026-11-17 | IG-1 | fresh-serif | sand | 26 | 1 | 0 | yes | 4 scores you'd rate too high. |
 | 2026-11-19 | IG-1 | fresh-hand | black-red | 65 | 1 | 1 | yes | 3 moves for the night everything breaks. |
 | 2026-11-20 | IG-1 | fresh-marker | cream-wine | 21 | 1 | 0 | yes | Your potential is a bill. It's past due. |
 | 2026-11-21 | IG-1 | fresh-inter | plum | 18 | 1 | 0 | yes | 4 things run your week when you don't. |
@@ -55,11 +54,12 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-12-01 | IG-1 | fresh-anton | paper-navy | 13 | 1 | 1 | yes | 4 questions your inner circle should pass. |
 | 2026-12-02 | IG-1 | fresh-type | plum | 12 | 1 | 0 | yes | 3 things quietly eat your raise. |
 | 2026-12-03 | IG-1 | fresh-black | sand | 20 | 1 | 1 | yes | 4 promises every money scam makes |
-| 2026-12-04 | IG-1 | fresh-marker | slate | 9 | 1 | 0 | yes | 3 lies a full calendar tells you |
+| 2026-12-04 | IG-1 | fresh-marker | slate | 10 | 2 | 0 | yes | 3 lies a full calendar tells you |
 | 2026-12-05 | TT-1 | fresh-inter | black-red | 165 | 2 | 0 | yes | Whoever can walk away sets the price. |
 | 2026-12-05 | IG-1 | fresh-serif | olive | 13 | 1 | 0 | yes | 3 things a paycheck will never give you |
-| 2026-12-06 | IG-3 | focus-list | - | 44 | 2 | 0 | yes | Ch17 focus list |
+| 2026-12-06 | IG-3 | focus-list | - | 45 | 3 | 0 | yes | Ch17 focus list |
 | 2026-12-07 | IG-1 | fresh-type | plum | 14 | 1 | 1 | yes | 2 things are true at the same time. |
-| 2026-12-08 | IG-1 | fresh-black | navy-gold | 6 | 0 | 0 | no (new) | Discipline isn't your problem. Your setup is. |
+| 2026-12-08 | IG-1 | fresh-black | navy-gold | 21 | 2 | 1 | yes | Discipline isn't your problem. Your setup is. |
+| 2026-12-09 | IG-1 | fresh-marker | paper-navy | 4 | 0 | 0 | no (new) | You'll leave 2 inheritances. Most only plan one. |
 
-19 logged posts matched, 146 not found in the metrics yet.
+19 logged posts matched, 147 not found in the metrics yet.
