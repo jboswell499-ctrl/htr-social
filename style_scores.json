@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 22:42",
+ "updated": "2026-12-13 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -10,10 +10,10 @@
    "comments": 0
   },
   "fresh-anton": {
-   "n": 1,
-   "avg_views": 13.0,
-   "avg_likes": 1.0,
-   "likes_per_100_views": 7.69,
+   "n": 2,
+   "avg_views": 80.5,
+   "avg_likes": 2.5,
+   "likes_per_100_views": 3.11,
    "shares": 1,
    "comments": 0
   },
@@ -42,26 +42,26 @@
    "comments": 0
   },
   "fresh-marker": {
-   "n": 4,
-   "avg_views": 15.5,
+   "n": 3,
+   "avg_views": 13.7,
    "avg_likes": 1.0,
-   "likes_per_100_views": 6.45,
+   "likes_per_100_views": 7.32,
    "shares": 1,
    "comments": 0
   },
   "fresh-serif": {
-   "n": 2,
-   "avg_views": 20.0,
+   "n": 3,
+   "avg_views": 16.7,
    "avg_likes": 1.0,
-   "likes_per_100_views": 5.0,
+   "likes_per_100_views": 6.0,
    "shares": 1,
    "comments": 0
   },
   "fresh-type": {
    "n": 2,
-   "avg_views": 13.0,
+   "avg_views": 13.5,
    "avg_likes": 1.0,
-   "likes_per_100_views": 7.69,
+   "likes_per_100_views": 7.41,
    "shares": 1,
    "comments": 0
   }
@@ -109,31 +109,39 @@
     "comments": 0
    },
    "fresh-marker": {
-    "n": 4,
-    "avg_views": 15.5,
+    "n": 3,
+    "avg_views": 13.7,
     "avg_likes": 1.0,
-    "likes_per_100_views": 6.45,
+    "likes_per_100_views": 7.32,
     "shares": 1,
     "comments": 0
    },
    "fresh-serif": {
-    "n": 2,
-    "avg_views": 20.0,
+    "n": 3,
+    "avg_views": 16.7,
     "avg_likes": 1.0,
-    "likes_per_100_views": 5.0,
+    "likes_per_100_views": 6.0,
     "shares": 1,
     "comments": 0
    },
    "fresh-type": {
     "n": 2,
-    "avg_views": 13.0,
+    "avg_views": 13.5,
     "avg_likes": 1.0,
-    "likes_per_100_views": 7.69,
+    "likes_per_100_views": 7.41,
     "shares": 1,
     "comments": 0
    }
   },
   "tiktok": {
+   "fresh-anton": {
+    "n": 1,
+    "avg_views": 148.0,
+    "avg_likes": 4.0,
+    "likes_per_100_views": 2.7,
+    "shares": 0,
+    "comments": 0
+   },
    "fresh-inter": {
     "n": 2,
     "avg_views": 133.5,
