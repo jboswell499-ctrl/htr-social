@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-14 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-15 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -10,8 +10,8 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 |---|---|---|---|---|---|---|
 | fresh-inter | 3 | 90.7 | 1.33 | 1.47 | 0 | 0 |
 | fresh-anton | 2 | 81.0 | 2.50 | 3.09 | 1 | 0 |
-| fresh-black | 3 | 72.7 | 2.67 | 3.67 | 2 | 0 |
-| focus-list | 2 | 35.0 | 2.00 | 5.71 | 1 | 0 |
+| fresh-black | 3 | 73.3 | 2.67 | 3.64 | 2 | 0 |
+| focus-list | 3 | 61.3 | 2.00 | 3.26 | 2 | 0 |
 | fresh-serif | 3 | 16.7 | 1.00 | 6.00 | 1 | 0 |
 | fresh-marker | 3 | 13.7 | 1.00 | 7.32 | 1 | 0 |
 | fresh-type | 3 | 13.3 | 0.67 | 5.00 | 1 | 0 |
@@ -21,7 +21,7 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
-| focus-list | 2 | 35.0 | 2.00 | 5.71 | 1 | 0 |
+| focus-list | 3 | 61.3 | 2.00 | 3.26 | 2 | 0 |
 | fresh-black | 2 | 21.0 | 1.50 | 7.14 | 2 | 0 |
 | fresh-serif | 3 | 16.7 | 1.00 | 6.00 | 1 | 0 |
 | fresh-marker | 3 | 13.7 | 1.00 | 7.32 | 1 | 0 |
@@ -34,7 +34,7 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
-| fresh-black | 1 | 176.0 | 5.00 | 2.84 | 0 | 0 |
+| fresh-black | 1 | 178.0 | 5.00 | 2.81 | 0 | 0 |
 | fresh-anton | 1 | 149.0 | 4.00 | 2.68 | 0 | 0 |
 | fresh-inter | 2 | 133.5 | 1.50 | 1.12 | 0 | 0 |
 
@@ -62,8 +62,10 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-12-10 | IG-1 | fresh-inter | forest | 5 | 1 | 0 | yes | 3 ways to describe your life. Only 1 is useful. |
 | 2026-12-11 | TT-1 | fresh-anton | coal-orange | 149 | 4 | 0 | yes | Beating yourself up isn't accountability. |
 | 2026-12-11 | IG-1 | fresh-serif | rust | 10 | 1 | 0 | yes | 1 hour tells you if your standard is real. |
-| 2026-12-12 | TT-1 | fresh-black | oxblood | 176 | 5 | 0 | yes | Bad season? Sort your life into 3 piles. |
+| 2026-12-12 | TT-1 | fresh-black | oxblood | 178 | 5 | 0 | yes | Bad season? Sort your life into 3 piles. |
 | 2026-12-12 | IG-1 | fresh-type | sand | 13 | 0 | 0 | yes | You survived it. That's not the win. |
-| 2026-12-13 | IG-3 | focus-list | - | 42 | 2 | 0 | no (new) | Ch1 focus list |
+| 2026-12-13 | IG-3 | focus-list | - | 114 | 2 | 1 | yes | Ch1 focus list |
+| 2026-12-14 | TT-1 | fresh-inter | navy-gold | 131 | 0 | 0 | no (new) | Motion isn't momentum. |
+| 2026-12-14 | IG-1 | fresh-marker | slate | 9 | 1 | 0 | no (new) | 3 things you're scared a real try would prove. |
 
-21 logged posts matched, 152 not found in the metrics yet.
+23 logged posts matched, 152 not found in the metrics yet.
