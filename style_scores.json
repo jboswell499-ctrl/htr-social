@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 22:42",
+ "updated": "2026-12-16 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -34,18 +34,18 @@
    "comments": 0
   },
   "fresh-inter": {
-   "n": 3,
-   "avg_views": 90.7,
-   "avg_likes": 1.33,
+   "n": 4,
+   "avg_views": 102.0,
+   "avg_likes": 1.5,
    "likes_per_100_views": 1.47,
    "shares": 0,
    "comments": 0
   },
   "fresh-marker": {
-   "n": 3,
-   "avg_views": 13.7,
+   "n": 4,
+   "avg_views": 13.2,
    "avg_likes": 1.0,
-   "likes_per_100_views": 7.32,
+   "likes_per_100_views": 7.55,
    "shares": 1,
    "comments": 0
   },
@@ -109,10 +109,10 @@
     "comments": 0
    },
    "fresh-marker": {
-    "n": 3,
-    "avg_views": 13.7,
+    "n": 4,
+    "avg_views": 13.2,
     "avg_likes": 1.0,
-    "likes_per_100_views": 7.32,
+    "likes_per_100_views": 7.55,
     "shares": 1,
     "comments": 0
    },
@@ -151,10 +151,10 @@
     "comments": 0
    },
    "fresh-inter": {
-    "n": 2,
-    "avg_views": 133.5,
-    "avg_likes": 1.5,
-    "likes_per_100_views": 1.12,
+    "n": 3,
+    "avg_views": 134.3,
+    "avg_likes": 1.67,
+    "likes_per_100_views": 1.24,
     "shares": 0,
     "comments": 0
    }
