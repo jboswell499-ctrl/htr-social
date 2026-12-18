@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-16 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-17 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -8,14 +8,14 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
+| fresh-anton | 3 | 108.7 | 2.33 | 2.15 | 1 | 0 |
 | fresh-inter | 4 | 102.0 | 1.50 | 1.47 | 0 | 0 |
-| fresh-anton | 2 | 81.0 | 2.50 | 3.09 | 1 | 0 |
 | fresh-black | 3 | 73.3 | 2.67 | 3.64 | 2 | 0 |
 | focus-list | 3 | 61.3 | 2.00 | 3.26 | 2 | 0 |
 | fresh-serif | 3 | 16.7 | 1.00 | 6.00 | 1 | 0 |
 | fresh-type | 3 | 13.3 | 0.67 | 5.00 | 1 | 0 |
 | fresh-marker | 4 | 13.2 | 1.00 | 7.55 | 1 | 0 |
-| fresh-hand | 1 | 9.0 | 1.00 | 11.11 | 0 | 0 |
+| fresh-hand | 2 | 8.0 | 0.50 | 6.25 | 0 | 0 |
 
 ## Instagram
 
@@ -27,7 +27,7 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 | fresh-type | 3 | 13.3 | 0.67 | 5.00 | 1 | 0 |
 | fresh-marker | 4 | 13.2 | 1.00 | 7.55 | 1 | 0 |
 | fresh-anton | 1 | 13.0 | 1.00 | 7.69 | 1 | 0 |
-| fresh-hand | 1 | 9.0 | 1.00 | 11.11 | 0 | 0 |
+| fresh-hand | 2 | 8.0 | 0.50 | 6.25 | 0 | 0 |
 | fresh-inter | 1 | 5.0 | 1.00 | 20.00 | 0 | 0 |
 
 ## Tiktok
@@ -35,7 +35,7 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
 | fresh-black | 1 | 178.0 | 5.00 | 2.81 | 0 | 0 |
-| fresh-anton | 1 | 149.0 | 4.00 | 2.68 | 0 | 0 |
+| fresh-anton | 2 | 156.5 | 3.00 | 1.92 | 0 | 0 |
 | fresh-inter | 3 | 134.3 | 1.67 | 1.24 | 0 | 0 |
 
 Read with care: fewer than 3 posts per look is noise, and TikTok views swing with the hook as much as with the look.
@@ -67,7 +67,9 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-12-13 | IG-3 | focus-list | - | 114 | 2 | 1 | yes | Ch1 focus list |
 | 2026-12-14 | TT-1 | fresh-inter | navy-gold | 136 | 2 | 0 | yes | Motion isn't momentum. |
 | 2026-12-14 | IG-1 | fresh-marker | slate | 12 | 1 | 0 | yes | 3 things you're scared a real try would prove. |
-| 2026-12-15 | TT-1 | fresh-anton | teal | 155 | 2 | 0 | no (new) | 4 ways feeling stuck pays you. |
-| 2026-12-15 | IG-1 | fresh-hand | cream-wine | 4 | 0 | 0 | no (new) | It wasn't your fault. It's still your move. |
+| 2026-12-15 | TT-1 | fresh-anton | teal | 164 | 2 | 0 | yes | 4 ways feeling stuck pays you. |
+| 2026-12-15 | IG-1 | fresh-hand | cream-wine | 7 | 0 | 0 | yes | It wasn't your fault. It's still your move. |
+| 2026-12-16 | TT-1 | fresh-black | bone-red | 149 | 6 | 0 | no (new) | The guy everyone calls isn't always the useful one. |
+| 2026-12-16 | IG-1 | fresh-serif | rust | 7 | 1 | 1 | no (new) | 3 things see past your image. |
 
-25 logged posts matched, 152 not found in the metrics yet.
+27 logged posts matched, 152 not found in the metrics yet.

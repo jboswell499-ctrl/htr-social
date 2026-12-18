@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 22:42",
+ "updated": "2026-12-17 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -10,10 +10,10 @@
    "comments": 0
   },
   "fresh-anton": {
-   "n": 2,
-   "avg_views": 81.0,
-   "avg_likes": 2.5,
-   "likes_per_100_views": 3.09,
+   "n": 3,
+   "avg_views": 108.7,
+   "avg_likes": 2.33,
+   "likes_per_100_views": 2.15,
    "shares": 1,
    "comments": 0
   },
@@ -26,10 +26,10 @@
    "comments": 0
   },
   "fresh-hand": {
-   "n": 1,
-   "avg_views": 9.0,
-   "avg_likes": 1.0,
-   "likes_per_100_views": 11.11,
+   "n": 2,
+   "avg_views": 8.0,
+   "avg_likes": 0.5,
+   "likes_per_100_views": 6.25,
    "shares": 0,
    "comments": 0
   },
@@ -93,10 +93,10 @@
     "comments": 0
    },
    "fresh-hand": {
-    "n": 1,
-    "avg_views": 9.0,
-    "avg_likes": 1.0,
-    "likes_per_100_views": 11.11,
+    "n": 2,
+    "avg_views": 8.0,
+    "avg_likes": 0.5,
+    "likes_per_100_views": 6.25,
     "shares": 0,
     "comments": 0
    },
@@ -135,10 +135,10 @@
   },
   "tiktok": {
    "fresh-anton": {
-    "n": 1,
-    "avg_views": 149.0,
-    "avg_likes": 4.0,
-    "likes_per_100_views": 2.68,
+    "n": 2,
+    "avg_views": 156.5,
+    "avg_likes": 3.0,
+    "likes_per_100_views": 1.92,
     "shares": 0,
     "comments": 0
    },
