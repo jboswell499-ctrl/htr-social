@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 22:42",
+ "updated": "2026-12-18 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -11,17 +11,17 @@
   },
   "fresh-anton": {
    "n": 3,
-   "avg_views": 108.7,
+   "avg_views": 109.0,
    "avg_likes": 2.33,
-   "likes_per_100_views": 2.15,
+   "likes_per_100_views": 2.14,
    "shares": 1,
    "comments": 0
   },
   "fresh-black": {
-   "n": 3,
-   "avg_views": 73.3,
-   "avg_likes": 2.67,
-   "likes_per_100_views": 3.64,
+   "n": 4,
+   "avg_views": 93.8,
+   "avg_likes": 3.5,
+   "likes_per_100_views": 3.73,
    "shares": 2,
    "comments": 0
   },
@@ -35,26 +35,26 @@
   },
   "fresh-inter": {
    "n": 4,
-   "avg_views": 102.0,
+   "avg_views": 102.8,
    "avg_likes": 1.5,
-   "likes_per_100_views": 1.47,
+   "likes_per_100_views": 1.46,
    "shares": 0,
    "comments": 0
   },
   "fresh-marker": {
    "n": 4,
-   "avg_views": 13.2,
+   "avg_views": 13.5,
    "avg_likes": 1.0,
-   "likes_per_100_views": 7.55,
+   "likes_per_100_views": 7.41,
    "shares": 1,
    "comments": 0
   },
   "fresh-serif": {
-   "n": 3,
-   "avg_views": 16.7,
+   "n": 4,
+   "avg_views": 15.8,
    "avg_likes": 1.0,
-   "likes_per_100_views": 6.0,
-   "shares": 1,
+   "likes_per_100_views": 6.35,
+   "shares": 2,
    "comments": 0
   },
   "fresh-type": {
@@ -102,26 +102,26 @@
    },
    "fresh-inter": {
     "n": 1,
-    "avg_views": 5.0,
+    "avg_views": 6.0,
     "avg_likes": 1.0,
-    "likes_per_100_views": 20.0,
+    "likes_per_100_views": 16.67,
     "shares": 0,
     "comments": 0
    },
    "fresh-marker": {
     "n": 4,
-    "avg_views": 13.2,
+    "avg_views": 13.5,
     "avg_likes": 1.0,
-    "likes_per_100_views": 7.55,
+    "likes_per_100_views": 7.41,
     "shares": 1,
     "comments": 0
    },
    "fresh-serif": {
-    "n": 3,
-    "avg_views": 16.7,
+    "n": 4,
+    "avg_views": 15.8,
     "avg_likes": 1.0,
-    "likes_per_100_views": 6.0,
-    "shares": 1,
+    "likes_per_100_views": 6.35,
+    "shares": 2,
     "comments": 0
    },
    "fresh-type": {
@@ -136,25 +136,25 @@
   "tiktok": {
    "fresh-anton": {
     "n": 2,
-    "avg_views": 156.5,
+    "avg_views": 157.0,
     "avg_likes": 3.0,
-    "likes_per_100_views": 1.92,
+    "likes_per_100_views": 1.91,
     "shares": 0,
     "comments": 0
    },
    "fresh-black": {
-    "n": 1,
-    "avg_views": 178.0,
-    "avg_likes": 5.0,
-    "likes_per_100_views": 2.81,
+    "n": 2,
+    "avg_views": 166.5,
+    "avg_likes": 5.5,
+    "likes_per_100_views": 3.3,
     "shares": 0,
     "comments": 0
    },
    "fresh-inter": {
     "n": 3,
-    "avg_views": 134.3,
+    "avg_views": 135.0,
     "avg_likes": 1.67,
-    "likes_per_100_views": 1.24,
+    "likes_per_100_views": 1.23,
     "shares": 0,
     "comments": 0
    }
