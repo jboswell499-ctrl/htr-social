@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18 22:42",
+ "updated": "2026-12-19 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
    "avg_views": 61.3,
-   "avg_likes": 2.0,
-   "likes_per_100_views": 3.26,
+   "avg_likes": 2.33,
+   "likes_per_100_views": 3.8,
    "shares": 2,
    "comments": 0
   },
@@ -28,41 +28,41 @@
   "fresh-hand": {
    "n": 2,
    "avg_views": 8.0,
-   "avg_likes": 0.5,
-   "likes_per_100_views": 6.25,
+   "avg_likes": 1.0,
+   "likes_per_100_views": 12.5,
    "shares": 0,
    "comments": 0
   },
   "fresh-inter": {
-   "n": 4,
-   "avg_views": 102.8,
-   "avg_likes": 1.5,
-   "likes_per_100_views": 1.46,
+   "n": 5,
+   "avg_views": 116.4,
+   "avg_likes": 1.4,
+   "likes_per_100_views": 1.2,
    "shares": 0,
    "comments": 0
   },
   "fresh-marker": {
    "n": 4,
-   "avg_views": 13.5,
-   "avg_likes": 1.0,
-   "likes_per_100_views": 7.41,
+   "avg_views": 14.0,
+   "avg_likes": 1.25,
+   "likes_per_100_views": 8.93,
    "shares": 1,
    "comments": 0
   },
   "fresh-serif": {
-   "n": 4,
-   "avg_views": 15.8,
-   "avg_likes": 1.0,
-   "likes_per_100_views": 6.35,
-   "shares": 2,
+   "n": 3,
+   "avg_views": 12.0,
+   "avg_likes": 1.33,
+   "likes_per_100_views": 11.11,
+   "shares": 1,
    "comments": 0
   },
   "fresh-type": {
-   "n": 3,
-   "avg_views": 13.3,
-   "avg_likes": 0.67,
-   "likes_per_100_views": 5.0,
-   "shares": 1,
+   "n": 4,
+   "avg_views": 13.0,
+   "avg_likes": 1.0,
+   "likes_per_100_views": 7.69,
+   "shares": 2,
    "comments": 0
   }
  },
@@ -71,8 +71,8 @@
    "focus-list": {
     "n": 3,
     "avg_views": 61.3,
-    "avg_likes": 2.0,
-    "likes_per_100_views": 3.26,
+    "avg_likes": 2.33,
+    "likes_per_100_views": 3.8,
     "shares": 2,
     "comments": 0
    },
@@ -95,8 +95,8 @@
    "fresh-hand": {
     "n": 2,
     "avg_views": 8.0,
-    "avg_likes": 0.5,
-    "likes_per_100_views": 6.25,
+    "avg_likes": 1.0,
+    "likes_per_100_views": 12.5,
     "shares": 0,
     "comments": 0
    },
@@ -110,26 +110,26 @@
    },
    "fresh-marker": {
     "n": 4,
-    "avg_views": 13.5,
-    "avg_likes": 1.0,
-    "likes_per_100_views": 7.41,
+    "avg_views": 14.0,
+    "avg_likes": 1.25,
+    "likes_per_100_views": 8.93,
     "shares": 1,
     "comments": 0
    },
    "fresh-serif": {
-    "n": 4,
-    "avg_views": 15.8,
-    "avg_likes": 1.0,
-    "likes_per_100_views": 6.35,
-    "shares": 2,
+    "n": 3,
+    "avg_views": 12.0,
+    "avg_likes": 1.33,
+    "likes_per_100_views": 11.11,
+    "shares": 1,
     "comments": 0
    },
    "fresh-type": {
-    "n": 3,
-    "avg_views": 13.3,
-    "avg_likes": 0.67,
-    "likes_per_100_views": 5.0,
-    "shares": 1,
+    "n": 4,
+    "avg_views": 13.0,
+    "avg_likes": 1.0,
+    "likes_per_100_views": 7.69,
+    "shares": 2,
     "comments": 0
    }
   },
@@ -151,10 +151,10 @@
     "comments": 0
    },
    "fresh-inter": {
-    "n": 3,
-    "avg_views": 135.0,
-    "avg_likes": 1.67,
-    "likes_per_100_views": 1.23,
+    "n": 4,
+    "avg_views": 144.0,
+    "avg_likes": 1.5,
+    "likes_per_100_views": 1.04,
     "shares": 0,
     "comments": 0
    }
