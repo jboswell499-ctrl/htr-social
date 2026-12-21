@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 22:42",
+ "updated": "2026-12-20 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -10,18 +10,18 @@
    "comments": 0
   },
   "fresh-anton": {
-   "n": 3,
-   "avg_views": 109.0,
-   "avg_likes": 2.33,
-   "likes_per_100_views": 2.14,
+   "n": 4,
+   "avg_views": 134.0,
+   "avg_likes": 3.5,
+   "likes_per_100_views": 2.61,
    "shares": 1,
    "comments": 0
   },
   "fresh-black": {
    "n": 4,
-   "avg_views": 93.8,
+   "avg_views": 94.0,
    "avg_likes": 3.5,
-   "likes_per_100_views": 3.73,
+   "likes_per_100_views": 3.72,
    "shares": 2,
    "comments": 0
   },
@@ -35,17 +35,17 @@
   },
   "fresh-inter": {
    "n": 5,
-   "avg_views": 116.4,
+   "avg_views": 116.6,
    "avg_likes": 1.4,
    "likes_per_100_views": 1.2,
    "shares": 0,
    "comments": 0
   },
   "fresh-marker": {
-   "n": 4,
-   "avg_views": 14.0,
-   "avg_likes": 1.25,
-   "likes_per_100_views": 8.93,
+   "n": 5,
+   "avg_views": 15.8,
+   "avg_likes": 1.2,
+   "likes_per_100_views": 7.59,
    "shares": 1,
    "comments": 0
   },
@@ -102,17 +102,17 @@
    },
    "fresh-inter": {
     "n": 1,
-    "avg_views": 6.0,
+    "avg_views": 7.0,
     "avg_likes": 1.0,
-    "likes_per_100_views": 16.67,
+    "likes_per_100_views": 14.29,
     "shares": 0,
     "comments": 0
    },
    "fresh-marker": {
-    "n": 4,
-    "avg_views": 14.0,
-    "avg_likes": 1.25,
-    "likes_per_100_views": 8.93,
+    "n": 5,
+    "avg_views": 15.8,
+    "avg_likes": 1.2,
+    "likes_per_100_views": 7.59,
     "shares": 1,
     "comments": 0
    },
@@ -135,18 +135,18 @@
   },
   "tiktok": {
    "fresh-anton": {
-    "n": 2,
-    "avg_views": 157.0,
-    "avg_likes": 3.0,
-    "likes_per_100_views": 1.91,
+    "n": 3,
+    "avg_views": 174.3,
+    "avg_likes": 4.33,
+    "likes_per_100_views": 2.49,
     "shares": 0,
     "comments": 0
    },
    "fresh-black": {
     "n": 2,
-    "avg_views": 166.5,
+    "avg_views": 167.0,
     "avg_likes": 5.5,
-    "likes_per_100_views": 3.3,
+    "likes_per_100_views": 3.29,
     "shares": 0,
     "comments": 0
    },
