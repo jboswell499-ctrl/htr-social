@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-24",
+ "picked": {
+  "TT-1": "block",
+  "TT-2": "classic",
+  "TT-3": "notebook",
+  "TT-4": "classic",
+  "IG-1": "editorial",
+  "IG-2": "block",
+  "IG-4": "notebook"
+ },
+ "used": {
+  "IG-4": {
+   "look": "notebook",
+   "palette": "-"
+  },
+  "IG-2": {
+   "look": "block",
+   "palette": "-"
+  },
+  "IG-1": {
+   "look": "fresh-anton",
+   "palette": "bone-red",
+   "spec": {
+    "pal": "bone-red",
+    "font": "anton",
+    "layout": "center",
+    "back": "corner",
+    "accent": "underline",
+    "marks": "squares"
+   }
+  },
+  "TT-1": {
+   "look": "fresh-black",
+   "palette": "coal-orange",
+   "spec": {
+    "pal": "coal-orange",
+    "font": "black",
+    "layout": "mid",
+    "back": "frame",
+    "accent": "stamp",
+    "marks": "dots"
+   }
+  }
+ }
+}
