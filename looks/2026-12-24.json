@@ -19,15 +19,11 @@
    "palette": "-"
   },
   "IG-1": {
-   "look": "fresh-anton",
-   "palette": "bone-red",
+   "look": "scene-texts",
+   "palette": "2",
    "spec": {
-    "pal": "bone-red",
-    "font": "anton",
-    "layout": "center",
-    "back": "corner",
-    "accent": "underline",
-    "marks": "squares"
+    "scene": "texts",
+    "variant": 2
    }
   },
   "TT-1": {

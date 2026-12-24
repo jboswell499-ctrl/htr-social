@@ -8,8 +8,9 @@ slides.json is a list of 4 to 7 objects:
 "text" is the big line: use | for line breaks (at most 4 lines, about 12 words) and wrap ONE
 word or phrase in *asterisks* for the accent. "small" is optional, one sentence, 18 words or fewer.
 
-Built for the TikTok feed, not as a brand card: no kicker, no rules, no footer promise. The only
-furniture is a progress bar (it tells the viewer there is more to swipe) and a small byline.
+Sets whose slug ends in -tt1 to -tt4 or -ig are rendered as scenes (scenes.py): a different object
+every time. Line breaks are then re-flowed to suit the scene. The layout in this file is only used
+for other slugs.
 Every slide keeps the top 15% (288 px) and bottom 22% (422 px) clear, and nothing sits under
 TikTok's right-hand button rail. Writes HTR_tt_<slug>_01.png ... and prints a STATUS line.
 Run hookcard.py first: it installs the brand fonts this needs.
@@ -67,59 +68,40 @@ document.fonts.ready.then(function(){
 
 
 def _delegate(slot, a, args, palette):
-    """New looks (2026-10-13): if today's pick for this slot is not classic, render with looks.py."""
+    """Swipe sets are rendered as scenes (2026-12-24): scenes.py builds a different object every time."""
     import subprocess
     here = os.path.dirname(os.path.abspath(__file__))
     sys.path.insert(0, os.path.join(os.path.dirname(here), "tools"))
     import pick_looks
     tt = slot.startswith("TT")
-    if tt and a.look not in ("auto", "fresh"):
-        # 2026-11-10, Justin: TikTok never shows the same image twice. The classic and the old looks
-        # repeat, so a TikTok set always gets a new design. "--look classic" now means: a new design in
-        # the roomiest typefaces (for copy that would not fit).
-        print("NOTE: TikTok sets always get a new design; --look %s gives a new design in a roomier typeface" % a.look)
-        a.look, roomy = "fresh", True
-    else:
-        roomy = False
-    if a.look in ("auto", "fresh"):
-        # 2026-11-09, Justin: "It needs to be different everyday. Not rotate between 5." Every set gets a
-        # design that has never been used before (fresh.py). A design whose typeface cannot hold the
-        # copy is swapped for another, up to three times, before the slides are flagged.
-        # 2026-11-10: every set is then checked against every swipe slide ever published
-        # (tools/tt_fresh_check.py): no repeated image, and a TikTok set's first slide must look clearly
-        # different from every earlier TikTok first slide. A set that fails is redesigned.
-        import fresh, glob as _g
-        sys.path.insert(0, os.path.join(os.path.dirname(here), "tools"))
-        import tt_fresh_check
-        day = pick_looks.today_ny().isoformat(); slides = json.load(open(a.json))
-        tried = ["anton", "hand", "marker", "type", "serif"] if roomy else []
-        rejected, best, new = [], None, roomy
-        for attempt in range(8):
-            sp = fresh.design_for(slot, day, avoid_fonts=tuple(tried), avoid_specs=tuple(rejected), new=new,
-                                  salt=a.slug)
-            print("LOOK: new design for %s: %s" % (slot, fresh.label(sp)))
+    if tt and a.look not in ("auto", "scene"):
+        # 2026-11-10, Justin: TikTok never shows the same image twice, and the old looks repeat.
+        print("NOTE: TikTok sets always get a new scene; --look %s is ignored" % a.look); a.look = "scene"
+    if a.look in ("auto", "scene"):
+        # 2026-12-24, Justin: "Styles all still look the same. Be more creative." Colour and typeface swaps
+        # on one layout (fresh.py) are retired; every set is now its own scene (scenes.py). A scene that
+        # cannot hold the copy, or that fails tools/tt_fresh_check.py, is swapped for the next one.
+        import scenes, glob as _g, tt_fresh_check
+        day = pick_looks.today_ny().isoformat(); slides = json.load(open(a.json)); rejected = []; short = 0
+        for attempt in range(12):
+            sp = scenes.pick(slot, day, a.motif, rejected)
+            if not sp: break
+            print("LOOK: %s: %s" % (slot, scenes.label(sp)))
             for f in _g.glob(os.path.join(a.outdir, "HTR_tt_%s_*.png" % a.slug)): os.remove(f)
-            bad, ok = fresh.render(slides, a.slug, sp, a.outdir, a.motif, a.workdir)
+            bad, ok = scenes.render(slides, a.slug, sp, a.outdir, a.workdir)
             if not ok: print("STATUS: fonts missing - do not publish these renders"); return 1
-            if bad:
-                if attempt >= 3: break
-                tried.append(sp["font"]); new = True; rejected.append(sp); continue
+            if bad: short += 1; rejected.append((sp["scene"], sp["variant"])); continue
             files = sorted(_g.glob(os.path.join(a.outdir, "HTR_tt_%s_*.png" % a.slug)))
-            fresh_ok, probs, near = tt_fresh_check.check(files, a.outdir, a.slug)
+            fresh_ok, probs, near = tt_fresh_check.check(files, a.outdir, a.slug, scene=sp["scene"])
             if not tt:                       # the Instagram set only has to avoid repeating an image
                 probs = [p for p in probs if p.startswith("SAME IMAGE")]; fresh_ok = not probs
             for p in probs: print("  " + p)
             if fresh_ok:
-                if near: print("FRESH CHECK: pass (first slide is %.1f from the nearest earlier TikTok)" % near[0])
-                break
-            score = near[0] if near else 0
-            if not best or score > best[0]: best = (score, sp)
-            rejected.append(sp); new = True
-        else:
-            print("FRESH CHECK: FAIL after 8 designs - do not publish this set"); return 1
-        pick_looks.record(slot, "fresh-" + sp["font"], sp["pal"], spec=sp)
-        print("STATUS: chromium - full brand quality" + (" (%d flagged)" % bad if bad else ""))
-        return 1 if bad else 0
+                print("FRESH CHECK: pass"); pick_looks.record(slot, "scene-" + sp["scene"], str(sp["variant"]), spec=sp)
+                print("STATUS: chromium - full brand quality"); return 0
+            rejected.append((sp["scene"], sp["variant"]))
+        print("FRESH CHECK: FAIL - do not publish this set%s" % (
+            " (%d scenes could not hold the copy: shorten the flagged slides and run again)" % short if short else "")); return 1
     look = a.look
     if a.motif != "none": look = "classic"
     if look == "classic":

@@ -154,7 +154,7 @@ LOOK_CSS = {
  transform:rotate(-4deg);box-shadow:0 2px 6px rgba(0,0,0,.08)}
 .inner{left:%(ps3)spx}
 .top{font-family:hand;font-size:%(hlab)spx;color:#5B6478}
-.big{font-family:hand;line-height:1.02}
+.big{font-family:hand;line-height:1.02;padding-right:.16em}
 .big .hl{position:relative;display:inline-block}
 .ring{position:absolute;pointer-events:none;overflow:visible}
 .small{font-family:hand;line-height:1.15;margin-top:24px;color:#3A4560}

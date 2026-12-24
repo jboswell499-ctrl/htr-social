@@ -55,7 +55,14 @@ def _set_of(name):
     m = re.match(r"HTR_tt_(.+)_\d\d\.(png|jpg)$", os.path.basename(name)); return m.group(1) if m else name
 
 
-def check(new_files, outdir=None, slug=None):
+SCENE_DAYS = 28
+
+def _recent(k):
+    import datetime
+    m = re.match(r"(\d{4}-\d\d-\d\d)", k)
+    return not m or (datetime.date.today() - datetime.date.fromisoformat(m.group(1))).days <= SCENE_DAYS
+
+def check(new_files, outdir=None, slug=None, scene=None):
     """Returns (ok, problems, glance distance of the new cover to its nearest earlier TikTok cover)."""
     hist = _history()
     problems = []
@@ -78,7 +85,9 @@ def check(new_files, outdir=None, slug=None):
     nearest = None
     if cover:
         g = newth[cover[0]][1]
-        covers = {k: v for k, v in pool.items() if re.search(r"_01\.(png|jpg)$", k) and _set_of(k) != slug
+        # a scene (scenes.py) may come back in the same colours once it has been off the feed for 28 days;
+        # the check for a repeated image still covers every slide ever posted
+        covers = {k: v for k, v in pool.items() if (not scene or _recent(k)) and re.search(r"_01\.(png|jpg)$", k) and _set_of(k) != slug
                   and re.search(r"-tt\d", _set_of(k))}
         if covers:
             nearest = min((float(np.abs(g - v[1]).mean()), k) for k, v in covers.items())

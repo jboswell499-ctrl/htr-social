@@ -7,6 +7,7 @@ Prints one line per slot, for example "TT-1 ledger". Reads style_scores.json (wr
 style_report.py) from the repo root if it exists.
 
 Rules
+- FROM 2026-12-24 SWIPE SETS ARE SCENES (renderers/scenes.py), recorded here as "scene-<name>". Before that:
 - FROM 2026-11-10 THE SWIPE SETS DO NOT USE THESE PICKS. Justin: "It needs to be different everyday.
   Not rotate between 5." tiktok_slides.py now builds a brand-new design for every set with
   renderers/fresh.py and records it here with record(..., spec=...). The rotation below is only what

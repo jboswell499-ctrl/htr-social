@@ -66,3 +66,19 @@ Justin: "Ensure that TikTok never posts the same image twice. Should look fresh 
   and redesigns the set until it passes (up to 8 designs; otherwise it exits 1 and the set is not published).
 - TikTok sets never fall back to the classic or older looks, which repeat. `--look classic` on a TikTok
   slug now gives a new design in a roomier typeface.
+
+## Swipe sets are scenes (2026-12-24)
+
+Justin: "Styles all still look the same. Be more creative."
+
+- `renderers/fresh.py` only swapped colours and typefaces on one layout, so every post read as the same poster. It is no
+  longer used. `renderers/scenes.py` renders each swipe set (TikTok and the Instagram Reel) as a different object: text
+  thread, receipt, ransom note, fight poster, newspaper, hazard sign, eye chart, lock screen, theatre marquee, flip board,
+  sticky notes, Swiss poster, stadium scoreboard, neon, comic, highway sign, chalkboard, torn paper, VHS. 19 scenes in 3
+  colourways each. Sunday (`--motif cross`) has its own three: church sign, stained glass, neon cross.
+- A scene rests until 10 others have run, and comes back in the colours it used least recently.
+- `tt_fresh_check.py` still refuses any image ever posted before. For scenes, the "first slide looks clearly different"
+  distance is measured against TikTok covers from the last 28 days instead of all time; otherwise the scenes would run out
+  after about two months and TikToks would start being skipped.
+- Preview: `scenes.py --sheet OUT_DIR --json slides.json [--scene NAME] [--variant 0|1|2]`.
+- To add a scene: write a function in `scenes.py` and add it to `SCENES`.
