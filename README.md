@@ -82,3 +82,10 @@ Justin: "Styles all still look the same. Be more creative."
   after about two months and TikToks would start being skipped.
 - Preview: `scenes.py --sheet OUT_DIR --json slides.json [--scene NAME] [--variant 0|1|2]`.
 - To add a scene: write a function in `scenes.py` and add it to `SCENES`.
+
+## Drop-in trend scenes (2026-12-25)
+
+`renderers/trend_scenes/` holds extra scenes made from trending formats, one per file: `SCENE` = the function, `UNTIL` = the last
+day it may run, or None. They take ordinary slides, so they join the normal rotation, and `--want` can ask for them. A file that
+fails to load is skipped and never stops the day's posts. First two: `recap` (bold year-end colour, until 2027-01-10) and
+`scrapbook` (taped notes in a ring-bound album). Take the format only: never a creator's words, images, layout or logos.

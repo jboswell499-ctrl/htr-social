@@ -582,6 +582,22 @@ WANT_REST = 6                                # a wanted scene may return sooner 
 SUNDAY = {f.__name__: f for f in (churchsign, stained, neoncross)}
 VARIANTS = 3
 SMALLPX = {"vhs": 72, "led": 72, "chalk": 68, "comic": 60, "marquee": 62, "churchsign": 62, "receipt": 46, "texts": 54}
+
+# More scenes from trends, one file each in renderers/trend_scenes/ (SCENE = the function, UNTIL = last day a
+# seasonal one may run, or None). They work with ordinary slides, so they join the normal rotation and can also
+# be asked for with --want. A file that fails to load is skipped, so it can never stop the day's posts.
+UNTIL = {}
+def _load_trend_scenes():
+    import importlib.util
+    sys.modules.setdefault("scenes", sys.modules[__name__])
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "trend_scenes", "*.py"))):
+        try:
+            spec = importlib.util.spec_from_file_location("trend_" + os.path.basename(f)[:-3], f)
+            m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); k = m.SCENE.__name__
+            if k in SCENES or k in SUNDAY or k in TREND: raise ValueError("name already used")
+            SCENES[k] = m.SCENE; UNTIL[k] = getattr(m, "UNTIL", None)
+        except Exception as e: print("NOTE: trend scene %s skipped: %s" % (os.path.basename(f), e))
+_load_trend_scenes()
 ALL = dict(SCENES, **SUNDAY, **TREND)
 
 
@@ -602,7 +618,9 @@ def history(date):
 def pick(slot, date, motif="none", rejected=(), hist=None, want=()):
     """The scene for a slot on a date, or None when every allowed scene has been rejected."""
     hist = history(date) if hist is None else hist
-    pool = list(SUNDAY if motif == "cross" else SCENES)
+    over = {k for k, u in UNTIL.items() if u and date > u}                          # seasonal scenes past their last day
+    want = [w for w in want if w not in over]
+    pool = [sc for sc in (SUNDAY if motif == "cross" else SCENES) if sc not in over]
     want = [] if motif == "cross" else [w for w in want if w in SCENES or w in TREND]
     pool += [w for w in want if w not in pool]
     if not rejected:
