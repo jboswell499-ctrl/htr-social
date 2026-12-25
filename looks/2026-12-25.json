@@ -1,0 +1,38 @@
+{
+ "date": "2026-12-25",
+ "picked": {
+  "TT-1": "classic",
+  "TT-2": "classic",
+  "TT-3": "editorial",
+  "TT-4": "classic",
+  "IG-1": "block",
+  "IG-2": "classic",
+  "IG-4": "block"
+ },
+ "used": {
+  "IG-4": {
+   "look": "block",
+   "palette": "-"
+  },
+  "IG-2": {
+   "look": "classic",
+   "palette": "brush"
+  },
+  "TT-1": {
+   "look": "scene-flipboard",
+   "palette": "0",
+   "spec": {
+    "scene": "flipboard",
+    "variant": 0
+   }
+  },
+  "IG-1": {
+   "look": "scene-stickies",
+   "palette": "2",
+   "spec": {
+    "scene": "stickies",
+    "variant": 2
+   }
+  }
+ }
+}
