@@ -9,6 +9,8 @@ thread, a receipt, a ransom note, a fight poster, a highway sign, and so on.
 pick() rules
   - a scene never comes back until at least 10 other scenes have run (all swipe slots together);
   - when it does come back it uses the colourway it used least recently;
+  - "want" (tiktok_slides.py --want) puts the scenes that match today's trend scan first, as long as
+    they are not among the last 6 sets; the fresh check still applies and the rotation is the fallback;
   - Sunday (motif="cross") uses the Sunday scenes, which are built around a cross.
 Every scene keeps the words inside the safe area (top 15% and bottom 22% clear, clear of TikTok's
 right-hand buttons). Artwork may run past it. Called by tiktok_slides.py.
@@ -481,12 +483,106 @@ def stained(s, i, n, v, r):
 
 def neoncross(s, i, n, v, r): return neon(s, i, n, v, r, cross=True)
 
+# ---------------------------------------------------------------- trend scenes (2026-12-25)
+# Justin: "Everyday search the explore or discover pages and see what styles are getting the most
+# traction/engagement and let's use those or create similar." These are our own drawings of slideshow
+# FORMATS that were measured as working; none copies a real post. Optional slide keys they understand:
+#   "vs":   ["the weak / loud / excuse line", "the strong / quiet / answer line"]   splitlines, versus
+#   "rows": [["Sign", "..."], ["Cost", "..."], ["Fix", "..."]]                      cheatsheet
+def _vs(s):
+    if s.get("vs"): return s["vs"]
+    ls = lines_of(s); k = max(1, len(ls) // 2); return [" ".join(ls[:k]), " ".join(ls[k:])] if len(ls) > 1 else None
+def _glow(r, cols, n=26, seed=1):
+    """An out-of-focus night view: soft discs of light on a dark ground."""
+    out = "".join("<circle cx='%d' cy='%d' r='%d' fill='%s' opacity='%.2f'/>" % (r.randint(-40, 1120), r.randint(-40, 1960), r.randint(34, 150), r.choice(cols), r.uniform(.10, .42)) for _ in range(n))
+    return svg("<filter id='b' x='-20%%' y='-20%%' width='140%%' height='140%%'><feGaussianBlur stdDeviation='9'/></filter><g filter='url(#b)'>%s</g>" % out, W, H)
+
+def essay(s, i, n, v, r):
+    """Plain book page, one line highlighted. No page numbers: slides never carry them."""
+    paper, ink, hi = [("#FBFAF6", "#161513", "#FFE45C"), ("#F1E7D3", "#2A1F14", "#F7B267"), ("#FFFFFF", "#101418", "#B8F0C8")][v]
+    ls = reflow(s, 800, 760 if s.get("small") else 960, .5, 1.2, 6)
+    sm = "<div class='sm'>%s</div>" % small_of(s) if s.get("small") else ""
+    css = """.card{background:%s}.card:before{content:'';position:absolute;left:0;top:0;bottom:0;width:90px;background:linear-gradient(90deg,rgba(0,0,0,.20),transparent)}
+    .rh{position:absolute;left:%dpx;top:300px;width:846px;color:%s;opacity:.5;border-top:4px solid}
+    .in{font-family:dmserif;letter-spacing:-.012em;line-height:1.16;color:%s}.in>div:not(.sm){white-space:nowrap}
+    em{font-style:normal;background:linear-gradient(transparent 14%%,%s 14%%,%s 90%%,transparent 90%%);padding:0 .1em;margin:0 -.1em}
+    .sm{font-family:dmserif;letter-spacing:0;line-height:1.34;opacity:.82}""" % (paper, X, ink, ink, hi, hi)
+    return css, "<div class='rh'></div>" + box(fit("".join("<div>%s</div>" % mk(l) for l in ls) + sm, 190, BW, 1000, "display:flex;align-items:center"), y=420, h=1000) + by(X, 1462, ink, "opacity:.6")
+
+def moody(s, i, n, v, r):
+    """Quiet habit list: an out-of-focus night, one calm line in a soft white label."""
+    bg, cols = [("linear-gradient(#0B1220,#1B2433)", ["#FFB65C", "#FF8A4C", "#7FB3FF"]), ("linear-gradient(#170E0B,#3A1E12)", ["#FFC36B", "#FF7A3D", "#FFE2A8"]), ("linear-gradient(#07140F,#16302A)", ["#9BE7C4", "#F4D58D", "#5FB3A1"])][v]
+    ls = reflow(s, 760, 520 if s.get("small") else 700, .56, 1.5, 5)
+    sm = "<div class='smw'><span>%s</span></div>" % small_of(s) if s.get("small") else ""
+    css = """.card{background:%s,%s}.card:after{content:'';position:absolute;inset:0;background:%s;opacity:.5}
+    .in{position:relative;z-index:3;font-family:inter7;letter-spacing:-.035em;line-height:1.14;display:flex;flex-direction:column;align-items:center}
+    .l{background:#fff;color:#131313;white-space:nowrap;padding:.14em .38em .18em;border-radius:.24em;margin-top:-.06em}
+    em{font-style:normal;color:#C2410C}.smw{margin-top:1.1em;font-size:.5em;line-height:1.35;color:#fff;text-align:center;text-shadow:0 2px 14px rgba(0,0,0,.7)}""" % (_glow(r, cols), bg, noise(.8, .22, 4))
+    return css, box(fit("".join("<div class='l'>%s</div>" % mk(l) for l in ls) + sm, 150, BW, 960, "display:flex;align-items:center;justify-content:center"), y=390, h=960, css="z-index:3") + by(X, 1455, "#fff", "opacity:.8")
+
+def notes(s, i, n, v, r):
+    """Exact words to copy: a phone note with a copy button."""
+    bg, card, ink, hot = [("#E9E7E1", "#FFFFFF", "#17171A", "#D97706"), ("#101114", "#1D1F24", "#F4F2EC", "#FFC845"), ("#CFE3F5", "#FFFFFF", "#0F1B2A", "#1D5FD1")][v]
+    ls = reflow(s, 740, 620 if s.get("small") else 800, .54, 1.16, 6)
+    sm = "<div class='sm'>%s</div>" % small_of(s) if s.get("small") else ""
+    css = """.card{background:%s}.nc{position:absolute;left:%dpx;top:300px;width:846px;height:1110px;background:%s;border-radius:54px;box-shadow:0 40px 80px rgba(0,0,0,.24)}
+    .tp{position:absolute;left:46px;right:46px;top:38px;display:flex;justify-content:space-between;align-items:center;font-family:inter7;font-size:40px;color:%s}
+    .cp{border:4px solid;border-radius:40px;padding:12px 32px;font-size:34px}
+    .in{font-family:inter7;letter-spacing:-.035em;line-height:1.14;color:%s}.in>div:not(.sm){white-space:nowrap}em{font-style:normal;color:%s}.sm{font-family:inter5;letter-spacing:-.5px;line-height:1.3;opacity:.8}""" % (bg, X, card, hot, ink, hot)
+    return css, "<div class='nc'><div class='tp'><span>&lsaquo; Notes</span><span class='cp'>Copy</span></div></div>" + box(fit("".join("<div>%s</div>" % mk(l) for l in ls) + sm, 170, 750, 900, "display:flex;align-items:center"), x=X + 48, y=450, w=750, h=900) + by(X + 48, 1448, "#fff" if v == 1 else "#17171A", "opacity:.6")
+
+def splitlines(s, i, n, v, r):
+    """Two stacked frames: the excuse on top, the quiet answer underneath."""
+    pair = _vs(s)
+    if not pair: return moody(s, i, n, v, r)
+    a, b = [("linear-gradient(160deg,#6E7B8A,#39424F)", "linear-gradient(200deg,#C98B4B,#5A2E17)"), ("linear-gradient(160deg,#8C6F6A,#43302F)", "linear-gradient(200deg,#6E9C8B,#20413A)"), ("linear-gradient(160deg,#5B5F77,#24273A)", "linear-gradient(200deg,#E3B97A,#8A5B2B)")][v]
+    f = lambda t, x: fit("<div class='t'>%s</div>" % mk(t), x, 760, 330, "display:flex;align-items:center;justify-content:center")
+    sm = "<div class='sq'>%s</div>" % small_of(s) if s.get("small") else ""
+    css = """.h{position:absolute;left:0;width:1080px;height:960px}.h:before{content:'';position:absolute;inset:0;background:%s}
+    .t{text-wrap:balance;font-family:inter5;letter-spacing:-.03em;line-height:1.2;color:#fff;text-align:center;text-shadow:0 3px 22px rgba(0,0,0,.45)}em{font-style:normal;font-family:inter7;border-bottom:.05em solid}
+    .sq{position:absolute;left:150px;width:780px;top:1330px;font-family:inter7;font-size:44px;line-height:1.3;color:#fff;text-align:center;text-wrap:balance}.ln{position:absolute;left:0;top:954px;width:1080px;height:12px;background:#fff}""" % noise(.85, .3, 6)
+    return css, "<div class='h' style='top:0;background:%s,%s'></div><div class='h' style='top:960px;background:%s,%s'></div><div class='ln'></div>" % (
+        _glow(r, ["#fff", "#CBD5E1"], 9), a, _glow(r, ["#FFD9A0", "#fff"], 9), b) + box(f(pair[0], 104), x=160, y=520, w=760, h=330) + box(f(pair[1], 104), x=160, y=1000, w=760, h=310) + sm + by(374, 1462, "#fff", "opacity:.85")
+
+def versus(s, i, n, v, r):
+    """Weak version, better version: judged at a glance."""
+    pair = _vs(s)
+    if not pair or (i == 0 and not s.get("vs")): return notes(s, i, n, v, r)
+    bg, c1, c2, ink = [("#F3F0E8", "#FFFFFF", "#141414", "#141414"), ("#14213D", "#22335C", "#FCA311", "#fff"), ("#FFD9CF", "#FFFFFF", "#0E4D3A", "#141414")][v]
+    k2 = "#141414" if v == 1 else "#fff"
+    def c(t, y, h, bgc, col, mark, mc, cut):
+        return "<div class='cd' style='top:%dpx;height:%dpx;background:%s;color:%s'><span class='mk' style='background:%s'>%s</span>%s</div>" % (y, h, bgc, col, mc, mark,
+            "<div style='position:absolute;left:52px;top:130px'>" + fit("<div class='t%s'>%s</div>" % (" cut" if cut else "", mk(t)), 118, 742, h - 178, "display:flex;align-items:center") + "</div>")
+    sm = "<div class='sq' style='color:%s'>%s</div>" % ("#fff" if v == 1 else "#141414", small_of(s)) if s.get("small") else ""
+    h = 480 if s.get("small") else 550
+    css = """.card{background:%s}.cd{position:absolute;left:%dpx;width:846px;border-radius:44px;box-shadow:0 26px 50px rgba(0,0,0,.16)}
+    .mk{position:absolute;left:44px;top:36px;width:80px;height:80px;border-radius:50%%;color:#fff;font-family:inter9;font-size:50px;line-height:78px;text-align:center}
+    .t{font-family:inter9;letter-spacing:-.045em;line-height:1.08}.cut{opacity:.62;text-decoration:line-through;text-decoration-thickness:.07em;text-decoration-color:#D62828}em{font-style:normal}
+    .sq{position:absolute;left:%dpx;width:846px;top:1330px;font-family:inter7;font-size:44px;line-height:1.3}""" % (bg, X, X)
+    return css, c(pair[0], 296, h, c1, ink, "&times;", "#D62828", True) + c(pair[1], 296 + h + 30, h, c2, k2, "&#10003;", "#2A9D5C", False) + sm + by(X, 1464, ink, "opacity:.6")
+
+def cheatsheet(s, i, n, v, r):
+    """The same three-part box on every slide: made to screenshot and keep."""
+    if not s.get("rows"): return essay(s, i, n, v, r)
+    bg, hd, hc, cell, ink = [("#FFFFFF", "#111", "#fff", "#F2F1EC", "#111"), ("#0F1E17", "#D8F26E", "#0F1E17", "#1C3228", "#F3F7EE"), ("#FFF3E4", "#B3261E", "#fff", "#FFFFFF", "#24130F")][v]
+    k = len(s["rows"]); rh = (960 - 26 * (k - 1)) // k
+    rows = "".join("<div class='rw' style='top:%dpx;height:%dpx'><b>%s</b><div style='position:absolute;left:40px;top:92px'>%s</div></div>" % (
+        520 + q * (rh + 26) - 30, rh - 14, esc(a), fit("<div class='t'>%s</div>" % mk(b), 76, 766, rh - 130, "display:flex;align-items:center")) for q, (a, b) in enumerate(s["rows"]))
+    css = """.card{background:%s}.hd{position:absolute;left:%dpx;top:290px;width:846px;height:176px;background:%s;color:%s;border-radius:26px}
+    .hd .in{font-family:inter9;letter-spacing:-.045em;line-height:1.05}.rw{position:absolute;left:%dpx;width:846px;background:%s;color:%s;border-radius:26px}
+    .rw b{position:absolute;left:40px;top:30px;font-family:inter9;font-size:38px;letter-spacing:.02em;color:%s}.t{font-family:inter7;letter-spacing:-.03em;line-height:1.16}em{font-style:normal;text-decoration:underline;text-underline-offset:.12em}""" % (bg, X, hd, hc, X, cell, ink, hd if v != 0 else "#C2410C")
+    return css, "<div class='hd'><div style='position:absolute;left:36px;top:14px'>%s</div></div>" % fit("<div>%s</div>" % mk(" ".join(lines_of(s))), 96, 774, 148, "display:flex;align-items:center") + rows + by(X, 1464, ink, "opacity:.6")
+
+
 SCENES = {f.__name__: f for f in (texts, receipt, ransom, fight, news, hazard, eyechart, lockscreen, marquee, flipboard,
-                                  stickies, swiss, led, neon, comic, roadsign, chalk, torn, vhs)}
+                                  stickies, swiss, led, neon, comic, roadsign, chalk, torn, vhs, essay, moody, notes)}
+# need "vs" or "rows" on the slides, so they only run when the day's trend scan asks for them (--want)
+TREND = {f.__name__: f for f in (splitlines, versus, cheatsheet)}
+WANT_REST = 6                                # a wanted scene may return sooner than REST, but never within 6 sets
 SUNDAY = {f.__name__: f for f in (churchsign, stained, neoncross)}
 VARIANTS = 3
 SMALLPX = {"vhs": 72, "led": 72, "chalk": 68, "comic": 60, "marquee": 62, "churchsign": 62, "receipt": 46, "texts": 54}
-ALL = dict(SCENES, **SUNDAY)
+ALL = dict(SCENES, **SUNDAY, **TREND)
 
 
 # ---------------------------------------------------------------- choosing
@@ -503,13 +599,15 @@ def history(date):
             if sp.get("scene") in ALL: out.append((d, slot, sp["scene"], sp.get("variant", 0)))
     return out
 
-def pick(slot, date, motif="none", rejected=(), hist=None):
+def pick(slot, date, motif="none", rejected=(), hist=None, want=()):
     """The scene for a slot on a date, or None when every allowed scene has been rejected."""
     hist = history(date) if hist is None else hist
     pool = list(SUNDAY if motif == "cross" else SCENES)
+    want = [] if motif == "cross" else [w for w in want if w in SCENES or w in TREND]
+    pool += [w for w in want if w not in pool]
     if not rejected:
         for d, s, sc, va in hist:
-            if d == date and s == slot and sc in pool: return {"scene": sc, "variant": va}      # a re-render keeps its scene
+            if d == date and s == slot and sc in pool and (not want or sc in want): return {"scene": sc, "variant": va}      # a re-render keeps its scene
     past = [(d, s, sc, va) for d, s, sc, va in hist if not (d == date and s == slot)]
     recent = []
     for _, _, sc, _ in past:
@@ -518,11 +616,17 @@ def pick(slot, date, motif="none", rejected=(), hist=None):
     rnd = random.Random(int(hashlib.sha256(("%s|%s" % (date, slot)).encode()).hexdigest(), 16))
     order = [sc for sc in pool if sc not in recent]; rnd.shuffle(order)             # never used first
     order += [sc for sc in reversed(recent) if sc not in rest]                      # then longest rested
+    if want:                                                                        # the trend scan's choice goes first
+        just_ran = {sc for _, _, sc, _ in past[:WANT_REST]}
+        first = [w for w in want if w not in just_ran]; order = first + [sc for sc in order if sc not in first and sc not in TREND]
     def variants(sc):
         used = [va for _, _, x, va in past if x == sc]
         vs = list(range(VARIANTS)); rnd.shuffle(vs)
         return sorted(vs, key=lambda va: -used.index(va) if va in used else -999)
     vmap = {sc: variants(sc) for sc in order}
+    for sc in order[:len(first)] if want else []:                                   # every colour of a wanted scene before giving it up
+        for va in vmap[sc]:
+            if (sc, va) not in rejected: return {"scene": sc, "variant": va}
     for k in range(VARIANTS):
         for sc in order:
             if (sc, vmap[sc][k]) not in rejected: return {"scene": sc, "variant": vmap[sc][k]}

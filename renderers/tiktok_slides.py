@@ -8,6 +8,8 @@ slides.json is a list of 4 to 7 objects:
 "text" is the big line: use | for line breaks (at most 4 lines, about 12 words) and wrap ONE
 word or phrase in *asterisks* for the accent. "small" is optional, one sentence, 18 words or fewer.
 
+--want scene1,scene2 asks for the scenes that match today's trend scan (trends/DATE.json); see scenes.py.
+
 Sets whose slug ends in -tt1 to -tt4 or -ig are rendered as scenes (scenes.py): a different object
 every time. Line breaks are then re-flowed to suit the scene. The layout in this file is only used
 for other slugs.
@@ -84,7 +86,7 @@ def _delegate(slot, a, args, palette):
         import scenes, glob as _g, tt_fresh_check
         day = pick_looks.today_ny().isoformat(); slides = json.load(open(a.json)); rejected = []; short = 0
         for attempt in range(12):
-            sp = scenes.pick(slot, day, a.motif, rejected)
+            sp = scenes.pick(slot, day, a.motif, rejected, want=[w for w in a.want.split(',') if w])
             if not sp: break
             print("LOOK: %s: %s" % (slot, scenes.label(sp)))
             for f in _g.glob(os.path.join(a.outdir, "HTR_tt_%s_*.png" % a.slug)): os.remove(f)
@@ -123,6 +125,7 @@ def main():
     ap.add_argument("--workdir", default=os.path.expanduser("~/htr-engine"))
     ap.add_argument("--motif", default="none", choices=["none", "cross"], help="cross: Sunday scripture days")
     ap.add_argument("--look", default="auto", help="auto (today's pick), classic, or a looks.py look")
+    ap.add_argument("--want", default="", help="scene names matching today's trend scan, best first, comma separated")
     a = ap.parse_args()
     m = re.search(r"-(tt[1-4]|ig)$", a.slug)
     if m:

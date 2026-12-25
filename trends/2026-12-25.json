@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-25",
+ "note": "First scan, done by hand on the afternoon Justin asked for it. Today's posts were already scheduled, so nothing was chosen.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "updated": "2026-12-24", "read": true},
+  {"url": "https://offcamera.ai/guides/tiktok-slideshow-trends", "updated": "2026-12-01", "read": true},
+  {"url": "https://chatfuel.com/blog/instagram-reels-trends", "updated": "2026-12-22", "read": true},
+  {"url": "https://newengen.com/insights/tiktok-trends/", "updated": "2026-12-18", "read": true},
+  {"url": "https://www.instagram.com/popular/discipline/", "read": false, "why": "site does not allow automated reading"},
+  {"url": "https://ads.tiktok.com/creative/creativeCenter/trends", "read": false, "why": "empty without a browser"},
+  {"url": "https://www.youtube.com/hashtag/mensmindset/shorts", "read": false, "why": "empty without a browser"}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume)", "scenes": ["moody", "essay"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume)", "scenes": ["cheatsheet"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume)", "scenes": ["versus"]},
+  {"format": "excuse line, answer line", "evidence": "one post, 2.5M views, 53K saves, Oct 5 (offcamera)", "scenes": ["splitlines"]},
+  {"format": "essay pages", "evidence": "one post, 415K views, 26K saves, Oct 27 (offcamera)", "scenes": ["essay"]}
+ ],
+ "chosen": {}
+}
