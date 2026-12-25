@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-24 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-25 14:26 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -8,8 +8,8 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
+| fresh-inter | 5 | 241.2 | 9.40 | 3.90 | 0 | 0 |
 | fresh-anton | 3 | 182.0 | 5.00 | 2.75 | 0 | 0 |
-| fresh-inter | 4 | 120.5 | 1.50 | 1.24 | 0 | 0 |
 | fresh-black | 5 | 77.8 | 2.80 | 3.60 | 2 | 0 |
 | focus-list | 3 | 55.7 | 2.33 | 4.19 | 1 | 0 |
 | fresh-marker | 4 | 15.8 | 1.50 | 9.52 | 1 | 0 |
@@ -33,9 +33,9 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
+| fresh-inter | 4 | 299.8 | 11.50 | 3.84 | 0 | 0 |
 | fresh-anton | 3 | 182.0 | 5.00 | 2.75 | 0 | 0 |
 | fresh-black | 2 | 169.0 | 5.50 | 3.25 | 0 | 0 |
-| fresh-inter | 3 | 158.3 | 1.67 | 1.05 | 0 | 0 |
 
 Read with care: fewer than 3 posts per look is noise, and TikTok views swing with the hook as much as with the look.
 
@@ -70,5 +70,7 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-12-18 | IG-1 | fresh-marker | coal-orange | 23 | 1 | 0 | yes | 3 things you're too scared to lose |
 | 2026-12-19 | IG-1 | fresh-black | navy-gold | 9 | 0 | 0 | yes | Your mood doesn't get a vote. |
 | 2026-12-20 | IG-3 | focus-list | - | 7 | 1 | 0 | yes | Ch8 focus list |
+| 2026-12-23 | TT-1 | fresh-inter | sand | 724 | 41 | 0 | yes | 4 sentences built to make you say yes. |
+| 2026-12-23 | IG-1 | fresh-marker | rust | 6 | 1 | 0 | no (new) | Every bad yes you ever said felt urgent. |
 
-27 logged posts matched, 157 not found in the metrics yet.
+29 logged posts matched, 159 not found in the metrics yet.

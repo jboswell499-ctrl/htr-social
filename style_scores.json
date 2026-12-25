@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 22:42",
+ "updated": "2026-12-25 14:26",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -34,10 +34,10 @@
    "comments": 0
   },
   "fresh-inter": {
-   "n": 4,
-   "avg_views": 120.5,
-   "avg_likes": 1.5,
-   "likes_per_100_views": 1.24,
+   "n": 5,
+   "avg_views": 241.2,
+   "avg_likes": 9.4,
+   "likes_per_100_views": 3.9,
    "shares": 0,
    "comments": 0
   },
@@ -143,10 +143,10 @@
     "comments": 0
    },
    "fresh-inter": {
-    "n": 3,
-    "avg_views": 158.3,
-    "avg_likes": 1.67,
-    "likes_per_100_views": 1.05,
+    "n": 4,
+    "avg_views": 299.8,
+    "avg_likes": 11.5,
+    "likes_per_100_views": 3.84,
     "shares": 0,
     "comments": 0
    }
