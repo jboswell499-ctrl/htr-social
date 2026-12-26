@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 14:26",
+ "updated": "2026-12-25 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -11,9 +11,9 @@
   },
   "fresh-anton": {
    "n": 3,
-   "avg_views": 182.0,
-   "avg_likes": 5.0,
-   "likes_per_100_views": 2.75,
+   "avg_views": 186.3,
+   "avg_likes": 5.33,
+   "likes_per_100_views": 2.86,
    "shares": 0,
    "comments": 0
   },
@@ -35,17 +35,17 @@
   },
   "fresh-inter": {
    "n": 5,
-   "avg_views": 241.2,
-   "avg_likes": 9.4,
-   "likes_per_100_views": 3.9,
+   "avg_views": 255.2,
+   "avg_likes": 10.6,
+   "likes_per_100_views": 4.15,
    "shares": 0,
    "comments": 0
   },
   "fresh-marker": {
-   "n": 4,
-   "avg_views": 15.8,
-   "avg_likes": 1.5,
-   "likes_per_100_views": 9.52,
+   "n": 5,
+   "avg_views": 14.0,
+   "avg_likes": 1.4,
+   "likes_per_100_views": 10.0,
    "shares": 1,
    "comments": 0
   },
@@ -58,10 +58,10 @@
    "comments": 0
   },
   "fresh-type": {
-   "n": 4,
-   "avg_views": 13.0,
+   "n": 3,
+   "avg_views": 13.3,
    "avg_likes": 1.0,
-   "likes_per_100_views": 7.69,
+   "likes_per_100_views": 7.5,
    "shares": 2,
    "comments": 0
   }
@@ -101,10 +101,10 @@
     "comments": 0
    },
    "fresh-marker": {
-    "n": 4,
-    "avg_views": 15.8,
-    "avg_likes": 1.5,
-    "likes_per_100_views": 9.52,
+    "n": 5,
+    "avg_views": 14.0,
+    "avg_likes": 1.4,
+    "likes_per_100_views": 10.0,
     "shares": 1,
     "comments": 0
    },
@@ -117,10 +117,10 @@
     "comments": 0
    },
    "fresh-type": {
-    "n": 4,
-    "avg_views": 13.0,
+    "n": 3,
+    "avg_views": 13.3,
     "avg_likes": 1.0,
-    "likes_per_100_views": 7.69,
+    "likes_per_100_views": 7.5,
     "shares": 2,
     "comments": 0
    }
@@ -128,9 +128,9 @@
   "tiktok": {
    "fresh-anton": {
     "n": 3,
-    "avg_views": 182.0,
-    "avg_likes": 5.0,
-    "likes_per_100_views": 2.75,
+    "avg_views": 186.3,
+    "avg_likes": 5.33,
+    "likes_per_100_views": 2.86,
     "shares": 0,
     "comments": 0
    },
@@ -144,9 +144,9 @@
    },
    "fresh-inter": {
     "n": 4,
-    "avg_views": 299.8,
-    "avg_likes": 11.5,
-    "likes_per_100_views": 3.84,
+    "avg_views": 317.2,
+    "avg_likes": 13.0,
+    "likes_per_100_views": 4.1,
     "shares": 0,
     "comments": 0
    }
