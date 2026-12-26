@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-26",
+ "note": "The trend pages could not be read this run (WebFetch permission not granted; searches did not return the pages). Fell back to the 2026-12-25 scan, as the guide allows. The TikTok was not made: Justin already has a TikTok on the calendar today.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch not permitted in this run; not found by search"},
+  {"url": "trends/2026-12-25.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "excuse line, answer line", "evidence": "one post, 2.5M views, 53K saves, Oct 5 (offcamera)", "scenes": ["splitlines"]}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, Justin's own TikTok is on at 7pm"},
+  "reel": {"format": "weak version vs better version", "why": "seen on the most accounts (10) in the latest scan, and the chapter itself is built on the consumer question against the investor question"}
+ }
+}
