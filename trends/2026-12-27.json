@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-27",
+ "note": "Sunday scripture day. The trend pages could not be read this run (WebFetch permission not granted; search did not return the pages). Fell back to the 2026-12-25 scan, as the guide allows. Format only, no --want, on Sunday. The TikTok was not made: another TikTok is already on the calendar today at 6pm.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch not permitted in this run; not found by search"},
+  {"url": "trends/2026-12-25.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "quiet habit list", "evidence": "not shown", "scenes": ["moody"]}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, a TikTok is already on at 6pm"},
+  "reel": {"format": "quiet habit list", "why": "Sunday focus list is the Reel; a numbered keep-hold-of list is the Sunday format and the vs formats are off on Sunday"}
+ }
+}
