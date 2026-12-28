@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 22:42",
+ "updated": "2026-12-27 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
@@ -11,9 +11,9 @@
   },
   "fresh-anton": {
    "n": 3,
-   "avg_views": 186.7,
+   "avg_views": 187.0,
    "avg_likes": 5.33,
-   "likes_per_100_views": 2.86,
+   "likes_per_100_views": 2.85,
    "shares": 0,
    "comments": 0
   },
@@ -34,18 +34,18 @@
    "comments": 0
   },
   "fresh-inter": {
-   "n": 5,
-   "avg_views": 256.2,
-   "avg_likes": 11.2,
-   "likes_per_100_views": 4.37,
+   "n": 4,
+   "avg_views": 285.2,
+   "avg_likes": 14.5,
+   "likes_per_100_views": 5.08,
    "shares": 0,
    "comments": 0
   },
   "fresh-marker": {
-   "n": 5,
-   "avg_views": 14.0,
-   "avg_likes": 1.4,
-   "likes_per_100_views": 10.0,
+   "n": 4,
+   "avg_views": 14.8,
+   "avg_likes": 1.25,
+   "likes_per_100_views": 8.47,
    "shares": 1,
    "comments": 0
   },
@@ -63,6 +63,22 @@
    "avg_likes": 1.0,
    "likes_per_100_views": 7.5,
    "shares": 2,
+   "comments": 0
+  },
+  "scene-flipboard": {
+   "n": 1,
+   "avg_views": 129.0,
+   "avg_likes": 4.0,
+   "likes_per_100_views": 3.1,
+   "shares": 0,
+   "comments": 0
+  },
+  "scene-stickies": {
+   "n": 1,
+   "avg_views": 21.0,
+   "avg_likes": 1.0,
+   "likes_per_100_views": 4.76,
+   "shares": 0,
    "comments": 0
   }
  },
@@ -101,10 +117,10 @@
     "comments": 0
    },
    "fresh-marker": {
-    "n": 5,
-    "avg_views": 14.0,
-    "avg_likes": 1.4,
-    "likes_per_100_views": 10.0,
+    "n": 4,
+    "avg_views": 14.8,
+    "avg_likes": 1.25,
+    "likes_per_100_views": 8.47,
     "shares": 1,
     "comments": 0
    },
@@ -123,14 +139,22 @@
     "likes_per_100_views": 7.5,
     "shares": 2,
     "comments": 0
+   },
+   "scene-stickies": {
+    "n": 1,
+    "avg_views": 21.0,
+    "avg_likes": 1.0,
+    "likes_per_100_views": 4.76,
+    "shares": 0,
+    "comments": 0
    }
   },
   "tiktok": {
    "fresh-anton": {
     "n": 3,
-    "avg_views": 186.7,
+    "avg_views": 187.0,
     "avg_likes": 5.33,
-    "likes_per_100_views": 2.86,
+    "likes_per_100_views": 2.85,
     "shares": 0,
     "comments": 0
    },
@@ -143,10 +167,18 @@
     "comments": 0
    },
    "fresh-inter": {
-    "n": 4,
-    "avg_views": 318.5,
-    "avg_likes": 13.75,
-    "likes_per_100_views": 4.32,
+    "n": 3,
+    "avg_views": 378.0,
+    "avg_likes": 19.0,
+    "likes_per_100_views": 5.03,
+    "shares": 0,
+    "comments": 0
+   },
+   "scene-flipboard": {
+    "n": 1,
+    "avg_views": 129.0,
+    "avg_likes": 4.0,
+    "likes_per_100_views": 3.1,
     "shares": 0,
     "comments": 0
    }
