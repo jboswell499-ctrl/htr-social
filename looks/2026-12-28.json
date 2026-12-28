@@ -1,0 +1,30 @@
+{
+ "date": "2026-12-28",
+ "picked": {
+  "TT-1": "editorial",
+  "TT-2": "classic",
+  "TT-3": "ledger",
+  "TT-4": "classic",
+  "IG-1": "notebook",
+  "IG-2": "block",
+  "IG-4": "editorial"
+ },
+ "used": {
+  "IG-4": {
+   "look": "editorial",
+   "palette": "-"
+  },
+  "IG-2": {
+   "look": "block",
+   "palette": "-"
+  },
+  "IG-1": {
+   "look": "scene-moody",
+   "palette": "1",
+   "spec": {
+    "scene": "moody",
+    "variant": 1
+   }
+  }
+ }
+}

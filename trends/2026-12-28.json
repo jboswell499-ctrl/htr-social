@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-28",
+ "note": "The trend pages could not be read this run (fetch permission not granted; search did not return the pages). Fell back to the 2026-12-24 measurements carried in the 2026-12-25 to 2026-12-27 scans, as the guide allows. The TikTok was not made: Justin's own TikTok is already on the calendar today at 6pm.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch permission not answered; not found by search"},
+  {"url": "web search: Instagram Reels carousel trends late December 2026", "read": false, "why": "results were general 2026 trend roundups, no dated slideshow numbers"},
+  {"url": "trends/2026-12-27.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "quiet habit list", "evidence": "not shown", "scenes": ["moody"]}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, Justin's own TikTok is on at 6pm"},
+  "reel": {"format": "one sentence frame repeated", "why": "second-strongest measured format (3 accounts, about 17x their usual), not used in the last 3 days, and the chapter's point fits one frame: a paycheck can't buy you ___"}
+ }
+}
