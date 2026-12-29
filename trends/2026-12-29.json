@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-29",
+ "note": "tryvolume.app and offcamera.ai could not be fetched this run (fetch permission not answered; not returned by search). One page was read: virlo.ai's slideshow study (updated 2026-11-19, data from a May 2026 scan). Fell back to the 2026-12-24 tryvolume measurements carried in the 2026-12-25 to 2026-12-28 scans, as the guide allows. The TikTok was not made: Justin's own TikTok is already on the calendar today at 7pm. The Reel was not scheduled: Justin's own Reel is on at 8am; its slides were still built for tonight's Story.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch permission not answered; not found by search"},
+  {"url": "https://offcamera.ai/guides/tiktok-slideshow-trends", "read": false, "why": "fetch permission not answered"},
+  {"url": "https://virlo.ai/resources/tiktok-slideshow-marketing", "read": true, "date": "2026-11-19 (May 2026 data)"},
+  {"url": "trends/2026-12-28.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "numbered rules list", "evidence": "22 of 117 viral slideshows, 3.07M views total (virlo, May 2026)", "scenes": ["moody"]}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, Justin's own TikTok is on at 7pm"},
+  "reel": {"format": "exact words to say", "why": "strongest measured format (6 accounts, about 20x their usual), not used in the last 3 days, and the chapter gives the exact questions to swap in"}
+ }
+}
