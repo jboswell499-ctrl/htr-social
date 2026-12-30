@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-28 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-29 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -10,9 +10,9 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 |---|---|---|---|---|---|---|
 | fresh-inter | 4 | 286.2 | 14.50 | 5.07 | 0 | 0 |
 | fresh-anton | 3 | 187.0 | 5.33 | 2.85 | 0 | 0 |
-| scene-flipboard | 1 | 129.0 | 4.00 | 3.10 | 0 | 0 |
+| scene-flipboard | 1 | 130.0 | 4.00 | 3.08 | 0 | 0 |
 | fresh-black | 4 | 92.5 | 3.25 | 3.51 | 1 | 0 |
-| focus-list | 2 | 61.0 | 2.00 | 3.28 | 1 | 0 |
+| focus-list | 3 | 57.0 | 2.00 | 3.51 | 2 | 0 |
 | scene-stickies | 1 | 23.0 | 1.00 | 4.35 | 0 | 0 |
 | fresh-marker | 4 | 15.0 | 1.25 | 8.33 | 1 | 0 |
 | fresh-type | 3 | 13.3 | 1.00 | 7.50 | 2 | 0 |
@@ -23,7 +23,7 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
-| focus-list | 2 | 61.0 | 2.00 | 3.28 | 1 | 0 |
+| focus-list | 3 | 57.0 | 2.00 | 3.51 | 2 | 0 |
 | scene-stickies | 1 | 23.0 | 1.00 | 4.35 | 0 | 0 |
 | fresh-black | 2 | 16.0 | 1.00 | 6.25 | 1 | 0 |
 | fresh-marker | 4 | 15.0 | 1.25 | 8.33 | 1 | 0 |
@@ -39,7 +39,7 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 | fresh-inter | 3 | 379.3 | 19.00 | 5.01 | 0 | 0 |
 | fresh-anton | 3 | 187.0 | 5.33 | 2.85 | 0 | 0 |
 | fresh-black | 2 | 169.0 | 5.50 | 3.25 | 0 | 0 |
-| scene-flipboard | 1 | 129.0 | 4.00 | 3.10 | 0 | 0 |
+| scene-flipboard | 1 | 130.0 | 4.00 | 3.08 | 0 | 0 |
 
 Read with care: fewer than 3 posts per look is noise, and TikTok views swing with the hook as much as with the look.
 
@@ -70,8 +70,9 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-12-20 | IG-3 | focus-list | - | 8 | 1 | 0 | yes | Ch8 focus list |
 | 2026-12-23 | TT-1 | fresh-inter | sand | 827 | 54 | 0 | yes | 4 sentences built to make you say yes. |
 | 2026-12-23 | IG-1 | fresh-marker | rust | 8 | 1 | 0 | yes | Every bad yes you ever said felt urgent. |
-| 2026-12-25 | TT-1 | scene-flipboard | 0 | 129 | 4 | 0 | yes | 3 calls that wreck a month with no savings. |
+| 2026-12-25 | TT-1 | scene-flipboard | 0 | 130 | 4 | 0 | yes | 3 calls that wreck a month with no savings. |
 | 2026-12-25 | IG-1 | scene-stickies | 2 | 23 | 1 | 0 | yes | Freedom starts with a boring savings account. |
-| 2026-12-27 | IG-3 | focus-list | - | 42 | 2 | 1 | no (new) | Ch15 focus list |
+| 2026-12-27 | IG-3 | focus-list | - | 49 | 2 | 1 | yes | Ch15 focus list |
+| 2026-12-28 | IG-1 | scene-moody | 1 | 3 | 1 | 0 | no (new) | 3 things your paycheck will never buy you |
 
-26 logged posts matched, 164 not found in the metrics yet.
+27 logged posts matched, 163 not found in the metrics yet.

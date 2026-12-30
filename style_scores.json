@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28 22:42",
+ "updated": "2026-12-29 22:42",
  "looks": {
   "focus-list": {
-   "n": 2,
-   "avg_views": 61.0,
+   "n": 3,
+   "avg_views": 57.0,
    "avg_likes": 2.0,
-   "likes_per_100_views": 3.28,
-   "shares": 1,
+   "likes_per_100_views": 3.51,
+   "shares": 2,
    "comments": 0
   },
   "fresh-anton": {
@@ -67,9 +67,9 @@
   },
   "scene-flipboard": {
    "n": 1,
-   "avg_views": 129.0,
+   "avg_views": 130.0,
    "avg_likes": 4.0,
-   "likes_per_100_views": 3.1,
+   "likes_per_100_views": 3.08,
    "shares": 0,
    "comments": 0
   },
@@ -85,11 +85,11 @@
  "by_network": {
   "instagram": {
    "focus-list": {
-    "n": 2,
-    "avg_views": 61.0,
+    "n": 3,
+    "avg_views": 57.0,
     "avg_likes": 2.0,
-    "likes_per_100_views": 3.28,
-    "shares": 1,
+    "likes_per_100_views": 3.51,
+    "shares": 2,
     "comments": 0
    },
    "fresh-black": {
@@ -176,9 +176,9 @@
    },
    "scene-flipboard": {
     "n": 1,
-    "avg_views": 129.0,
+    "avg_views": 130.0,
     "avg_likes": 4.0,
-    "likes_per_100_views": 3.1,
+    "likes_per_100_views": 3.08,
     "shares": 0,
     "comments": 0
    }
