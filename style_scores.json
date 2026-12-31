@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29 22:42",
+ "updated": "2026-12-30 22:42",
  "looks": {
   "focus-list": {
    "n": 3,
-   "avg_views": 57.0,
+   "avg_views": 57.3,
    "avg_likes": 2.0,
-   "likes_per_100_views": 3.51,
+   "likes_per_100_views": 3.49,
    "shares": 2,
    "comments": 0
   },
@@ -58,11 +58,11 @@
    "comments": 0
   },
   "fresh-type": {
-   "n": 3,
-   "avg_views": 13.3,
+   "n": 2,
+   "avg_views": 12.5,
    "avg_likes": 1.0,
-   "likes_per_100_views": 7.5,
-   "shares": 2,
+   "likes_per_100_views": 8.0,
+   "shares": 1,
    "comments": 0
   },
   "scene-flipboard": {
@@ -70,6 +70,14 @@
    "avg_views": 130.0,
    "avg_likes": 4.0,
    "likes_per_100_views": 3.08,
+   "shares": 0,
+   "comments": 0
+  },
+  "scene-moody": {
+   "n": 1,
+   "avg_views": 3.0,
+   "avg_likes": 1.0,
+   "likes_per_100_views": 33.33,
    "shares": 0,
    "comments": 0
   },
@@ -86,9 +94,9 @@
   "instagram": {
    "focus-list": {
     "n": 3,
-    "avg_views": 57.0,
+    "avg_views": 57.3,
     "avg_likes": 2.0,
-    "likes_per_100_views": 3.51,
+    "likes_per_100_views": 3.49,
     "shares": 2,
     "comments": 0
    },
@@ -133,11 +141,19 @@
     "comments": 0
    },
    "fresh-type": {
-    "n": 3,
-    "avg_views": 13.3,
+    "n": 2,
+    "avg_views": 12.5,
     "avg_likes": 1.0,
-    "likes_per_100_views": 7.5,
-    "shares": 2,
+    "likes_per_100_views": 8.0,
+    "shares": 1,
+    "comments": 0
+   },
+   "scene-moody": {
+    "n": 1,
+    "avg_views": 3.0,
+    "avg_likes": 1.0,
+    "likes_per_100_views": 33.33,
+    "shares": 0,
     "comments": 0
    },
    "scene-stickies": {

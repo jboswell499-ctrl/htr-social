@@ -1,6 +1,6 @@
 # HTR style report
 
-Updated 2026-12-29 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
+Updated 2026-12-30 22:42 (America/New_York). Scores use posts at least 48 hours old; newer posts are listed but not scored.
 
 Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach drop).
 
@@ -12,25 +12,27 @@ Not scored: Tiktok posts from 2026-10-16 12:00 to 2026-11-02 23:59 (TikTok reach
 | fresh-anton | 3 | 187.0 | 5.33 | 2.85 | 0 | 0 |
 | scene-flipboard | 1 | 130.0 | 4.00 | 3.08 | 0 | 0 |
 | fresh-black | 4 | 92.5 | 3.25 | 3.51 | 1 | 0 |
-| focus-list | 3 | 57.0 | 2.00 | 3.51 | 2 | 0 |
+| focus-list | 3 | 57.3 | 2.00 | 3.49 | 2 | 0 |
 | scene-stickies | 1 | 23.0 | 1.00 | 4.35 | 0 | 0 |
 | fresh-marker | 4 | 15.0 | 1.25 | 8.33 | 1 | 0 |
-| fresh-type | 3 | 13.3 | 1.00 | 7.50 | 2 | 0 |
+| fresh-type | 2 | 12.5 | 1.00 | 8.00 | 1 | 0 |
 | fresh-serif | 2 | 11.5 | 1.50 | 13.04 | 1 | 0 |
 | fresh-hand | 1 | 7.0 | 1.00 | 14.29 | 0 | 0 |
+| scene-moody | 1 | 3.0 | 1.00 | 33.33 | 0 | 0 |
 
 ## Instagram
 
 | Look | Posts | Avg views | Avg likes | Likes per 100 views | Shares | Comments |
 |---|---|---|---|---|---|---|
-| focus-list | 3 | 57.0 | 2.00 | 3.51 | 2 | 0 |
+| focus-list | 3 | 57.3 | 2.00 | 3.49 | 2 | 0 |
 | scene-stickies | 1 | 23.0 | 1.00 | 4.35 | 0 | 0 |
 | fresh-black | 2 | 16.0 | 1.00 | 6.25 | 1 | 0 |
 | fresh-marker | 4 | 15.0 | 1.25 | 8.33 | 1 | 0 |
-| fresh-type | 3 | 13.3 | 1.00 | 7.50 | 2 | 0 |
+| fresh-type | 2 | 12.5 | 1.00 | 8.00 | 1 | 0 |
 | fresh-serif | 2 | 11.5 | 1.50 | 13.04 | 1 | 0 |
 | fresh-hand | 1 | 7.0 | 1.00 | 14.29 | 0 | 0 |
 | fresh-inter | 1 | 7.0 | 1.00 | 14.29 | 0 | 0 |
+| scene-moody | 1 | 3.0 | 1.00 | 33.33 | 0 | 0 |
 
 ## Tiktok
 
@@ -47,7 +49,6 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 
 | Date | Slot | Look | Palette | Views | Likes | Shares | Scored | Hook |
 |---|---|---|---|---|---|---|---|---|
-| 2026-12-07 | IG-1 | fresh-type | plum | 15 | 1 | 1 | yes | 2 things are true at the same time. |
 | 2026-12-08 | IG-1 | fresh-black | navy-gold | 22 | 2 | 1 | yes | Discipline isn't your problem. Your setup is. |
 | 2026-12-09 | IG-1 | fresh-marker | paper-navy | 17 | 1 | 1 | yes | You'll leave 2 inheritances. Most only plan one. |
 | 2026-12-10 | IG-1 | fresh-inter | forest | 7 | 1 | 0 | yes | 3 ways to describe your life. Only 1 is useful. |
@@ -72,7 +73,7 @@ Read with care: fewer than 3 posts per look is noise, and TikTok views swing wit
 | 2026-12-23 | IG-1 | fresh-marker | rust | 8 | 1 | 0 | yes | Every bad yes you ever said felt urgent. |
 | 2026-12-25 | TT-1 | scene-flipboard | 0 | 130 | 4 | 0 | yes | 3 calls that wreck a month with no savings. |
 | 2026-12-25 | IG-1 | scene-stickies | 2 | 23 | 1 | 0 | yes | Freedom starts with a boring savings account. |
-| 2026-12-27 | IG-3 | focus-list | - | 49 | 2 | 1 | yes | Ch15 focus list |
-| 2026-12-28 | IG-1 | scene-moody | 1 | 3 | 1 | 0 | no (new) | 3 things your paycheck will never buy you |
+| 2026-12-27 | IG-3 | focus-list | - | 50 | 2 | 1 | yes | Ch15 focus list |
+| 2026-12-28 | IG-1 | scene-moody | 1 | 3 | 1 | 0 | yes | 3 things your paycheck will never buy you |
 
-27 logged posts matched, 163 not found in the metrics yet.
+26 logged posts matched, 165 not found in the metrics yet.
