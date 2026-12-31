@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-31",
+ "note": "tryvolume.app could not be fetched (fetch permission not answered). startups.co.uk December list read; its trends are audio and lip-sync memes that need filming, so none fit. Fell back to the 2026-12-24 tryvolume measurements carried in earlier scans. The TikTok was not made: a TikTok is already on the calendar today at 6pm. The Reel was not made either (an Instagram Reel is already on at 8am); its slide set was built only for tonight's Story. The versus look was asked for and is resting, so the set uses the essay look with the weak line and the better line on one slide.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch permission not answered"},
+  {"url": "https://startups.co.uk/news/social-media-trends-december-2026/", "updated": "2026-12-01", "read": true},
+  {"url": "trends/2026-12-25.json to trends/2026-12-30.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "month-by-month year recap", "evidence": "named trend, no numbers shown (startups.co.uk, 2026-12-01)", "scenes": ["recap"]}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, a TikTok is already on at 6pm"},
+  "reel": {"format": "weak version vs better version", "why": "not used in the last 3 days, measured on 10 accounts, and New Year's Eve is the night people make the weak version of a promise"}
+ }
+}
