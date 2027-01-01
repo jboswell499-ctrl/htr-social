@@ -1,0 +1,30 @@
+{
+ "date": "2027-01-01",
+ "picked": {
+  "TT-1": "notebook",
+  "TT-2": "classic",
+  "TT-3": "classic",
+  "TT-4": "classic",
+  "IG-1": "ledger",
+  "IG-2": "classic",
+  "IG-4": "editorial"
+ },
+ "used": {
+  "IG-4": {
+   "look": "editorial",
+   "palette": "-"
+  },
+  "IG-2": {
+   "look": "classic",
+   "palette": "swipe"
+  },
+  "IG-1": {
+   "look": "scene-chalk",
+   "palette": "2",
+   "spec": {
+    "scene": "chalk",
+    "variant": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "date": "2027-01-01",
+ "note": "tryvolume.app could not be fetched (fetch permission not answered, and search did not return the page). Read Social Media Examiner's 2027 Instagram piece (2026-12-10): carousels are the top reach format, carousels with music do better, copy should be functional not fancy; no slide counts or hooks shown. Fell back to the 2026-12-24 tryvolume measurements carried in earlier scans, skipping formats used in the last 3 days. The TikTok was not made: a TikTok is already on the calendar today at 6pm.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch permission not answered"},
+  {"url": "https://www.socialmediaexaminer.com/instagram-content-in-2027-whats-worth-your-time-and-what-isnt/", "updated": "2026-12-10", "read": true},
+  {"url": "trends/2026-12-25.json to trends/2026-12-31.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay", "chalk"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "carousel with music, functional copy", "evidence": "named as top reach format, no numbers shown (Social Media Examiner, 2026-12-10)", "scenes": []}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, a TikTok is already on at 6pm"},
+  "reel": {"format": "one sentence frame repeated", "why": "not used in the last 3 days, 17x on 3 accounts, and 'They'll remember how you...' repeated slide after slide fits a legacy point"}
+ }
+}
