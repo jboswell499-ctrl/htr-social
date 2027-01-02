@@ -1,0 +1,20 @@
+{
+ "date": "2027-01-02",
+ "note": "tryvolume.app could not be fetched again (fetch permission not answered, not in search results). Read virlo.ai's study of 117 viral TikTok slideshows (updated 2026-11-19): transformation and listicle lead; 10-slide story sets and 2-slide before/after are the winning counts. Kept the 2026-12-24 tryvolume measurements carried in earlier scans, skipping formats used in the last 3 days. TikTok not made: a TikTok is already on the calendar today at 7pm. The Reel was not scheduled either (an 8am Reel is already on); its slides feed tonight's Story.",
+ "sources": [
+  {"url": "https://tryvolume.app/working/slideshows", "read": false, "why": "fetch permission not answered"},
+  {"url": "https://virlo.ai/resources/tiktok-slideshow-marketing", "updated": "2026-11-19", "read": true},
+  {"url": "trends/2026-12-25.json to trends/2027-01-01.json", "read": true}
+ ],
+ "top": [
+  {"format": "exact words to say", "evidence": "6 accounts, typically 20x their usual (tryvolume, 2026-12-24)", "scenes": ["notes", "texts"]},
+  {"format": "one sentence frame repeated", "evidence": "3 accounts, typically 17x (tryvolume, 2026-12-24)", "scenes": ["moody", "essay", "chalk"]},
+  {"format": "weak version vs better version", "evidence": "10 accounts, typically 4x (tryvolume, 2026-12-24)", "scenes": ["versus"]},
+  {"format": "same three-part box every slide", "evidence": "3 accounts, typically 6x (tryvolume, 2026-12-24)", "scenes": ["cheatsheet"]},
+  {"format": "numbered listicle", "evidence": "22 of 117 viral slideshows, 3.07M views (virlo.ai, 2026-11-19)", "scenes": []}
+ ],
+ "chosen": {
+  "tiktok": {"format": "none", "why": "not made: daily cap, a TikTok is already on at 7pm"},
+  "reel": {"format": "exact words to say", "why": "strongest measured format (20x on 6 accounts), not used in the last 3 days, and the audit is literally sentences you say to yourself while scoring"}
+ }
+}
